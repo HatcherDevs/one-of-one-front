@@ -15,8 +15,8 @@
     --light-yellow: #f3ebde;
     --very-light-yellow: #fefdf8;
     --medium-yellow: #f7f3e8;
-    --alt-font: "Open Sans", sans-serif;
-    --primary-font: "Open Sans", sans-serif;
+    --alt-font: "IBM Plex Sans Arabic", sans-serif;
+    --primary-font: "IBM Plex Sans Arabic", sans-serif;
 }
 /* reset */
 @media (max-width: 1199px) {

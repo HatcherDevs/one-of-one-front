@@ -33,10 +33,10 @@ Table of contents
 @import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
 :root {
-  --alt-font: "Open Sans", sans-serif;
-  --primary-font: "Open Sans", sans-serif;
+  --alt-font: "IBM Plex Sans Arabic", sans-serif;
+  --primary-font: "IBM Plex Sans Arabic", sans-serif;
 }
 /* ===================================
     02. CSS color variable
