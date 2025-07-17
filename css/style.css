@@ -83,6 +83,11 @@ Table of contents
 /* ===================================
     03. Reset
 ====================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
 .alt-font {
   font-family: var(--alt-font);
 }

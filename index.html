@@ -23,9 +23,11 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
     <link rel="stylesheet" href="css/barber.css" />
+
 </head>
 
 <body data-mobile-nav-style="classic">
+    
     <!-- start header -->
     <header>
         <!-- Sidebar -->
@@ -586,6 +588,28 @@ document.addEventListener('DOMContentLoaded', function() {
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js"></script>
+
+<script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js"></script>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+  const lenis = new Lenis({
+    duration: 1.6,
+    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    smooth: true
+  });
+
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+  }
+
+  requestAnimationFrame(raf);
+});
+
+</script>
+
 </body>
 
 </html>
