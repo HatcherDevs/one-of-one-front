@@ -88,12 +88,11 @@
                 <div class="col-lg-9 col-md-12 text-center"
                     data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                     <!-- <span class="fs-16 text-white text-uppercase text-shadow-double-large ls-3px d-block mb-25px sm-mb-15px">Place,</span> -->
-                    <h1
-                        class="fs-90 md-fs-80 ls-minus-4px mb-0 md-mb-20px text-shadow-double-large xs-fs-60 xs-ls-minus-2px fw-400"
+                    <h1 class="fs-90 md-fs-80 ls-minus-4px mb-0 md-mb-20px text-shadow-double-large xs-fs-60 xs-ls-minus-2px fw-lighter"
                         style="color: #dacec3;">Principle,</h1>
-                    <h1 class="fs-90 md-fs-80 ls-minus-4px mb-35px md-mb-20px text-shadow-double-large xs-fs-60 xs-ls-minus-2px fw-400 mr-xs-0"
+                    <h1 class="fs-90 md-fs-80 ls-minus-4px mb-35px md-mb-20px text-shadow-double-large xs-fs-60 xs-ls-minus-2px fw-lighter mr-xs-0"
                         style="margin-right: 450px;color: #dacec3;">Person,</h1>
-                    <h1 class="fs-90 md-fs-80 ls-minus-4px mb-35px md-mb-20px text-shadow-double-large xs-fs-60 xs-ls-minus-2px fw-400"
+                    <h1 class="fs-90 md-fs-80 ls-minus-4px mb-35px md-mb-20px text-shadow-double-large xs-fs-60 xs-ls-minus-2px fw-lighter"
                         style="margin-left: 40px;color: #dacec3;">& Place</h1>
                     <!-- <a href="#appointment" class="btn btn-extra-large btn-round-edge btn-box-shadow btn-switch-text btn-white left-icon section-link">
                             <span>
@@ -102,7 +101,7 @@
                             </span>
                         </a> -->
                 </div>
-                
+
             </div>
         </div>
     </section>
@@ -113,18 +112,28 @@
     <section class="p-0 bg-very-light-gray overflow-hidden position-relative" id="about"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'
         style="background-color: #a8a192;">
+<style>
+#triangle-rotating {
 
+    transform: translate(-50%, -50%);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+</style>
         <!-- مثلث في منتصف القسم -->
-        <img src="images/home/triangle-p-center.png" alt="Triangle"
-            class="position-absolute top-50 start-50 translate-middle img-fluid d-none d-xl-block"
-            style="max-width: 200px; z-index: 2;">
-
+<img id="triangle-rotating" src="images/home/triangle-p-center.png" alt="Triangle"
+  class="position-absolute top-50 start-50 img-fluid d-none d-xl-block"
+  style="max-width: 200px; z-index: 2; transition: transform 0.6s cubic-bezier(0.22,1,0.36,1);" />
+<!-- translate-middle  -->
         <div class="container-fluid p-0">
             <div class="row justify-content-center g-0">
 
                 <div class="col-lg-6 p-8 pb-10 pt-10 xl-p-6 md-p-8 xs-pb-15 text-center text-lg-start appear anime-child anime-complete"
                     data-anime='{ "el": "childs", "willchange": "transform", "opacity": [0, 1], "rotateY": [-90, 0], "rotateZ": [-10, 0], "translateY": [80, 0], "translateZ": [50, 0], "staggervalue": 200, "duration": 500, "delay": 300, "easing": "easeOutCirc" }'>
-                    <h2 class="text-dark-gray fw-600 ls-minus-2px w-80 lg-w-100 logo_about" style="will-change: transform;">
+                    <h2 class="text-dark-gray fw-600 ls-minus-2px w-80 lg-w-100 logo_about"
+                        style="will-change: transform;">
                         <img src="images/OneOneLogoBrown.svg" alt="Logo" class="img-fluid">
                     </h2>
                     <p class="w-70 lg-w-100 mb-30px "
@@ -143,9 +152,9 @@
                     </a>
                 </div>
                 <div class="col-lg-6 p-8 pb-10 position-relative pt-10 xl-p-6 md-p-8 xs-pb-15 text-center text-lg-start appear anime-child anime-complete"
+                     id="about-bg-change"
                     style="background-image: url(images/home/about-section.png);background-size: cover; background-position: center;"
                     data-anime='{ "el": "childs", "willchange": "transform", "opacity": [0, 1], "rotateY": [-90, 0], "rotateZ": [-10, 0], "translateY": [80, 0], "translateZ": [50, 0], "staggervalue": 200, "duration": 500, "delay": 300, "easing": "easeOutCirc" }'>
-                    <!-- <div class="col-lg-6 position-relative" style="background-image: url(images/home/about-section.png); background-size: cover; background-position: center;"> -->
                     <div class="overlay"
                         style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-color: rgba(0,0,0,0.3); z-index: 1;">
                     </div>
@@ -169,7 +178,7 @@
     <!-- End section -->
 
     <!-- Start Projects Section -->
-    <section class="p-0 overflow-hidden position-relative" style="background-color: #e6ded5;" id="current_projects"
+    <section class="p-lg-8 overflow-hidden position-relative" style="background-color: #e6ded5;" id="current_projects"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
         <div class="container-fluid p-0">
             <div class="row g-0 align-items-center">
@@ -193,62 +202,214 @@
                 </div>
 
                 <!-- صور المشاريع -->
-                 
+
                 <style>
-                    @media (max-width: 767px) {
-  .mobile-project-image img,.mobile-project-image{
-    height: auto!important;
-  }
-}
+                    .current_projects .card {
+                        transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                            opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                            z-index 0.3s;
 
-.current_projects .card {
-    background: transparent;
-    padding: 0;
-    margin: 0;
-    border: 0;
-    height: 100%;
-}
+                        width: 32.8%;
+                        opacity: 1;
+                        z-index: 1;
+                    }
 
-@media (min-width: 1200px) {
-  .current_projects .card {
-    width: 32.8%;
-    height: 100%;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-  }
-  .current_projects .card img {
-    height: 400px;
-    width: 100%;
-  }
-}
-@media (max-width: 1100px) and (min-width: 767px) {
-  .current_projects .card {
-    width: 49.8%;
-    height: 100%;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-  }
-  .current_projects .card img {
-    height: 300px;
-    width: 100%;
-  }
-}
+                    .current_projects:hover .card {
+                        width: 25%;
+                        opacity: 0.7;
+                    }
+
+                    .current_projects .card:hover {
+                        width: 48%;
+                        opacity: 1;
+                        z-index: 2;
+                    }
+
+
+                    @media (min-width: 1200px) {
+                        .current_projects .card {
+                            width: 32.8%;
+                            height: 100%;
+                            display: flex;
+                            justify-content: space-around;
+                            align-items: center;
+                        }
+
+                        .current_projects .card img {
+                            width: 100%;
+                            height: 400px;
+                            object-fit: cover;
+                            object-position: center;
+                            border-radius: 10px;
+                            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+                        }
+
+                        .current_projects .card:hover img {
+                            /* transform: scale(1.03) rotate(-1deg); */
+                        }
+
+                    }
+
+                    @media (max-width: 1100px) and (min-width: 767px) {
+                        .current_projects .card {
+                            width: 33%;
+                            height: 100%;
+                            display: flex;
+                            justify-content: space-around;
+                            align-items: center;
+                        }
+
+                        .current_projects:hover .card {
+                            width: 22%;
+                        }
+
+                        .current_projects .card:hover {
+                            width: 56%;
+                        }
+
+                        .current_projects .card img {
+                            width: 100%;
+                            height: 400px;
+                            object-fit: cover;
+                            object-position: center;
+                            border-radius: 10px;
+                            transition: all 0.3s;
+                        }
+
+                        .current_projects .card:hover img {
+                            transform: scale(1.03) rotate(-1deg);
+                        }
+
+                    }
+
+                    @media (max-width:767px) {
+
+
+                        .mobile-project-image img,
+                        .mobile-project-image {
+                            height: auto !important;
+                        }
+
+
+                        .current_projects .card,
+                        .current_projects:hover .card,
+                        .current_projects .card:hover {
+                            width: 100% !important;
+                            opacity: 1 !important;
+                        }
+
+
+
+
+
+                    }
+
+
+                    .main-title {
+                        position: absolute;
+                        top: 32px;
+                        left: 0;
+                        right: 0;
+                        text-align: center;
+                        font-size: 2.2rem;
+                        font-weight: bold;
+                        color: #434B42;
+                        z-index: 3;
+                        letter-spacing: 1px;
+                        pointer-events: none;
+                        transition: opacity 0.33s;
+                    }
+
+
+                    .card:hover .main-title,
+                    .card:focus-within .main-title {
+                        opacity: 0;
+                    }
+
+
+                    .card-overlay-custom {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                        background: rgba(30, 23, 18, 0.62);
+                        color: #fff;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        opacity: 0;
+                        transition: opacity 0.33s, filter 0.4s;
+                        border-radius: 10px;
+                        padding: 40px 30px 30px 30px;
+                        pointer-events: none;
+                        z-index: 4;
+                    }
+
+
+                    .card:hover .card-overlay-custom,
+                    .card:focus-within .card-overlay-custom {
+                        opacity: 1;
+                        pointer-events: all;
+                        filter: blur(0);
+                    }
+
+
+                    .overlay-title {
+                        font-size: 2.5rem;
+                        font-weight: bold;
+                        margin-bottom: 8px;
+                        letter-spacing: 1px;
+                        text-shadow: 0 3px 18px rgba(0, 0, 0, 0.25);
+                    }
+
+                    .overlay-desc {
+                        font-size: 1.15rem;
+                        line-height: 1.6;
+                        font-weight: 400;
+                        margin-bottom: 0;
+                        color: #eedfcd;
+                        text-shadow: 0 1px 6px rgba(0, 0, 0, .18);
+                    }
                 </style>
                 <div class="col-12 p-0 m-0">
                     <div class="row g-0 current_projects" style="display: flex;justify-content: space-between;">
-                        <div class="col-lg-4 col-md-4 col-12 card">
+                        <!-- Vision Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-1.png" class="img-fluid" alt="Project 1">
+                            <h3 class="main-title">Vision</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Vision</h3>
+                                <p class="overlay-desc">To be the leading innovative force in real estate and urban
+                                    development across the region.</p>
+                            </div>
                         </div>
-                        <div class="col-lg-4 col-md-4 col-12 card">
+                        <!-- Mission Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-2.png" class="img-fluid" alt="Project 2">
+                            <h3 class="main-title">Mission</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Mission</h3>
+                                <p class="overlay-desc">Deliver exceptional architectural solutions by integrating
+                                    creativity, quality, and sustainability.</p>
+                            </div>
                         </div>
-                        <div class="col-lg-4 col-md-4 col-12 card">
+                        <!-- Value Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-3.png" class="img-fluid" alt="Project 3">
+                            <h3 class="main-title">Value</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Value</h3>
+                                <p class="overlay-desc">Integrity, customer focus, innovation, and constant improvement
+                                    guide all our work.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
+
+
 
             </div>
         </div>
@@ -256,7 +417,7 @@
     <!-- End Projects Section -->
 
     <!-- Start Latest News Section -->
-    <section class="p-lg-8 bg-light-gray" style="background-color: #e6ded5;"
+    <section class="p-lg-8 bg-light-gray d-none" style="background-color: #e6ded5;"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
         <div class="container-fluid px-5">
             <div class="row g-0">
@@ -274,7 +435,8 @@
                             <p class="mb-1 small text-muted">
                                 <i class="bi bi-calendar3 me-2"></i> November 10, 2024
                             </p>
-                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">Lorem ipsum dolor sit amet, consectetuer
+                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">Lorem ipsum dolor sit amet,
+                                consectetuer
                                 adipiscing elit, sed diam</h5>
                             <p class="card-text text-muted small lh-sm">
                                 One off one Developments, the real estate arm of Diamond Group, participated in
@@ -293,7 +455,8 @@
                             <p class="mb-1 small text-muted">
                                 <i class="bi bi-calendar3 me-2"></i> November 10, 2024
                             </p>
-                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">Nonummy nibh euismod tincidunt ut laoreet
+                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">Nonummy nibh euismod tincidunt ut
+                                laoreet
                                 dolore magna aliquam erat</h5>
                             <p class="card-text text-muted small lh-sm">
                                 One off one Developments, the real estate arm of Diamond Group, participated in
@@ -312,7 +475,8 @@
                             <p class="mb-1 small text-muted">
                                 <i class="bi bi-calendar3 me-2"></i> November 10, 2024
                             </p>
-                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">Volutpat. Ut wisi enim ad minim veniam, quis
+                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">Volutpat. Ut wisi enim ad minim
+                                veniam, quis
                                 nostrud exerci tation ullamcorper</h5>
                             <p class="card-text text-muted small lh-sm">
                                 One off one Developments, the real estate arm of Diamond Group, participated in
@@ -364,14 +528,18 @@
                         <ul class="nav justify-content-center justify-content-md-end flex-wrap">
                             <li class="nav-item"><a href="about.html" class="nav-link text-white px-4 small">About
                                     us</a></li>
-                            <li class="nav-item"><a href="project.html" class="nav-link text-white px-4 small">Projects</a></li>
+                            <li class="nav-item"><a href="project.html"
+                                    class="nav-link text-white px-4 small">Projects</a></li>
                             <!-- <li class="nav-item"><a href="#" class="nav-link text-white px-4 small">Property
                                     Listings</a></li> -->
-                            <li class="nav-item"><a href="news-and-press.html" class="nav-link text-white px-4 small">News & Press</a>
+                            <li class="nav-item"><a href="news-and-press.html"
+                                    class="nav-link text-white px-4 small">News & Press</a>
                             </li>
                             <!-- <li class="nav-item"><a href="#" class="nav-link text-white px-4 small">Inquires</a></li> -->
-                            <li class="nav-item"><span class="nav-link text-white px-4 small" style="direction: ltr;">+20216881</span></li>
-                            <li class="nav-item"><a href="contact-us.html" class="nav-link text-white px-4 small">Contact us</a></li>
+                            <li class="nav-item"><span class="nav-link text-white px-4 small"
+                                    style="direction: ltr;">16881</span></li>
+                            <li class="nav-item"><a href="contact-us.html"
+                                    class="nav-link text-white px-4 small">Contact us</a></li>
                         </ul>
                     </div>
                 </div>
@@ -383,6 +551,27 @@
 
 
 
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const triangle = document.getElementById('triangle-rotating');
+  if (!triangle) return; // تحقق من وجود العنصر
+
+  const images = [
+    "images/home/about-section.png",
+    "images/home/about-section2.png",
+    "images/home/about-section3.png"
+  ];
+  let angle = 0;
+  let imgIndex = 0;
+
+  setInterval(function() {
+    angle += 360;
+    triangle.style.transform = `translate(-50%, -50%) rotate(${angle}deg)`;
+    imgIndex = (imgIndex + 1) % images.length;
+    document.getElementById('about-bg-change').style.backgroundImage = `url('${images[imgIndex]}')`;
+  }, 5000);
+});
+</script>
 
 
 
