@@ -27,7 +27,7 @@
 </head>
 
 <body data-mobile-nav-style="classic">
-    
+
     <!-- start header -->
     <header>
         <!-- Sidebar -->
@@ -114,21 +114,20 @@
     <section class="p-0 bg-very-light-gray overflow-hidden position-relative" id="about"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'
         style="background-color: #a8a192;">
-<style>
-#triangle-rotating {
+        <style>
+            #triangle-rotating {
 
-    transform: translate(-50%, -50%);
-  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-  transform-origin: 50% 50%;
-  will-change: transform;
-}
-
-</style>
+                transform: translate(-50%, -50%);
+                transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+                transform-origin: 50% 50%;
+                will-change: transform;
+            }
+        </style>
         <!-- مثلث في منتصف القسم -->
-<img id="triangle-rotating" src="images/home/triangle-p-center.png" alt="Triangle"
-  class="position-absolute top-50 start-50 img-fluid d-none d-xl-block"
-  style="max-width: 200px; z-index: 2; transition: transform 0.6s cubic-bezier(0.22,1,0.36,1);" />
-<!-- translate-middle  -->
+           <img src="images/home/triangle-p-center.png" alt="Triangle"
+            class="position-absolute top-50 start-50 translate-middle img-fluid d-none d-xl-block"
+            style="max-width: 200px; z-index: 2;">
+        <!-- translate-middle  id="triangle-rotating" -->
         <div class="container-fluid p-0">
             <div class="row justify-content-center g-0">
 
@@ -154,7 +153,7 @@
                     </a>
                 </div>
                 <div class="col-lg-6 p-8 pb-10 position-relative pt-10 xl-p-6 md-p-8 xs-pb-15 text-center text-lg-start appear anime-child anime-complete"
-                     id="about-bg-change"
+                    id="about-bg-change"
                     style="background-image: url(images/home/about-section.png);background-size: cover; background-position: center;"
                     data-anime='{ "el": "childs", "willchange": "transform", "opacity": [0, 1], "rotateY": [-90, 0], "rotateZ": [-10, 0], "translateY": [80, 0], "translateZ": [50, 0], "staggervalue": 200, "duration": 500, "delay": 300, "easing": "easeOutCirc" }'>
                     <div class="overlay"
@@ -242,7 +241,7 @@
                             height: 400px;
                             object-fit: cover;
                             object-position: center;
-                            border-radius: 10px;
+                            /* border-radius: 10px; */
                             transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
                         }
 
@@ -274,7 +273,7 @@
                             height: 400px;
                             object-fit: cover;
                             object-position: center;
-                            border-radius: 10px;
+                            /* border-radius: 10px; */
                             transition: all 0.3s;
                         }
 
@@ -309,13 +308,13 @@
 
                     .main-title {
                         position: absolute;
-                        top: 32px;
+                        top: 50%;
                         left: 0;
                         right: 0;
                         text-align: center;
                         font-size: 2.2rem;
                         font-weight: bold;
-                        color: #434B42;
+                        color: #eedfcd;
                         z-index: 3;
                         letter-spacing: 1px;
                         pointer-events: none;
@@ -344,10 +343,11 @@
                         text-align: center;
                         opacity: 0;
                         transition: opacity 0.33s, filter 0.4s;
-                        border-radius: 10px;
+                        /* border-radius: 10px; */
                         padding: 40px 30px 30px 30px;
                         pointer-events: none;
                         z-index: 4;
+                            padding-top: 12%;
                     }
 
 
@@ -378,6 +378,20 @@
                 </style>
                 <div class="col-12 p-0 m-0">
                     <div class="row g-0 current_projects" style="display: flex;justify-content: space-between;">
+
+
+                          <!-- Mission Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
+                            <img src="images/home/projects/project-2.png" class="img-fluid" alt="Project 2">
+                            <h3 class="main-title">Mission</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Mission</h3>
+                                <p class="overlay-desc">Deliver exceptional architectural solutions by integrating
+                                    creativity, quality, and sustainability.</p>
+                            </div>
+                        </div>
+
+
                         <!-- Vision Card -->
                         <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-1.png" class="img-fluid" alt="Project 1">
@@ -388,16 +402,7 @@
                                     development across the region.</p>
                             </div>
                         </div>
-                        <!-- Mission Card -->
-                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
-                            <img src="images/home/projects/project-2.png" class="img-fluid" alt="Project 2">
-                            <h3 class="main-title">Mission</h3>
-                            <div class="card-overlay-custom">
-                                <h3 class="overlay-title">Mission</h3>
-                                <p class="overlay-desc">Deliver exceptional architectural solutions by integrating
-                                    creativity, quality, and sustainability.</p>
-                            </div>
-                        </div>
+                      
                         <!-- Value Card -->
                         <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-3.png" class="img-fluid" alt="Project 3">
@@ -512,7 +517,7 @@
 
                 <!-- Navigation Links -->
                 <div class="col-lg-9 col-md-5 col-12 ps-4 mb-1 mb-md-0">
-                    <div class="">
+                    <div class=""style="margin-bottom: -55px;">
                         <!-- Social Icons -->
                         <div class="text-center text-md-end px-4 mb-2 mb-md-0">
                             <div class="d-flex justify-content-center justify-content-md-end gap-3">
@@ -527,7 +532,7 @@
                             </div>
                         </div>
 
-                        <ul class="nav justify-content-center justify-content-md-end flex-wrap">
+                        <ul class="nav justify-content-center justify-content-md-end flex-wrap d-none">
                             <li class="nav-item"><a href="about.html" class="nav-link text-white px-4 small">About
                                     us</a></li>
                             <li class="nav-item"><a href="project.html"
@@ -553,7 +558,7 @@
 
 
 
-<script>
+    <!-- <script>
 document.addEventListener('DOMContentLoaded', function() {
   const triangle = document.getElementById('triangle-rotating');
   if (!triangle) return; // تحقق من وجود العنصر
@@ -574,7 +579,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }, 5000);
 });
 </script>
-
+ -->
 
 
 
@@ -589,26 +594,26 @@ document.addEventListener('DOMContentLoaded', function() {
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js"></script>
 
-<script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js"></script>
 
 
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-  const lenis = new Lenis({
-    duration: 1.6,
-    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-    smooth: true
-  });
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const lenis = new Lenis({
+                duration: 1.6,
+                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                smooth: true
+            });
 
-  function raf(time) {
-    lenis.raf(time);
-    requestAnimationFrame(raf);
-  }
+            function raf(time) {
+                lenis.raf(time);
+                requestAnimationFrame(raf);
+            }
 
-  requestAnimationFrame(raf);
-});
+            requestAnimationFrame(raf);
+        });
 
-</script>
+    </script>
 
 </body>
 
