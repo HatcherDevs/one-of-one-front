@@ -122,7 +122,7 @@
                 </div>
 
                 <div class="col-md-4 col-12 mb-4 pe-3">
-                    <p class="small lh-base pe-4" style="color: #EAE4DE;">
+                    <p class="small lh-base pe-4 text-justify" style="color: #EAE4DE;">
                         Founded in 2025, One of One was established by an entrepreneurial board with deep expertise in
                         premium land acquisition and real estate development.
                         Driven by a singular vision—to turn ideas into lasting realities, we are supported by a
@@ -134,7 +134,7 @@
                 </div>
 
                 <div class="col-md-4 col-12 mb-4 pe-3">
-                    <p class="small lh-base pe-3" style="color: #EAE4DE;">
+                    <p class="small lh-base pe-3 text-justify" style="color: #EAE4DE;">
                         of its residents and honors the contributions of every stakeholder involved and its
                         surroundings.
                         With a people-first philosophy at our core, we champion sustainable development by blending
@@ -146,51 +146,96 @@
 
             </div>
 
+
+
+            <style>
+.cards-row {
+  display: flex;
+}
+
+.card-box {
+  flex: 1 1 0;
+  transition: flex-basis 0.4s ease-in-out;
+  margin: 0 12px;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  max-width: 33.33%;
+}
+
+.card-content {
+  background-size: cover;
+  background-position: center;
+  min-height: 250px;
+  position: relative;
+  box-shadow: 0 2px 16px 0 rgba(60,49,43,0.09);
+  padding: 36px 24px;
+}
+
+.card-content h4 {
+  color: #EAE4DE;
+  margin-bottom: 12px;
+  font-size: 2rem;
+}
+
+.card-content p {
+  color: #EAE4DE;
+  opacity: 0;
+  max-height: 0;
+  pointer-events: none;
+  transition: opacity 0.33s cubic-bezier(.4,0,.2,1), max-height 0.25s;
+  overflow: hidden;
+}
+
+.card-box:hover {
+  flex: 2 1 0; 
+  z-index: 2;
+  max-width: 100%;
+}
+
+
+.card-box:hover .card-content p {
+  opacity: 1;
+  max-height: 300px;
+  pointer-events: all;
+}
+
+
+
+
+
+            </style>
             <!-- البطاقات الثلاث -->
-            <div class="row g-0 ">
+         <div class="row g-0 cards-row">
+  <div class="card-box">
+    <div class="card-content" style="background-image: url('images/about/mission.png');">
+      <h4>Our mission</h4>
+      <p>
+        We aim to create a positive impact in the real estate market, fostering trust and satisfaction among our stakeholders...
+      </p>
+    </div>
+  </div>
+  <div class="card-box">
+    <div class="card-content" style="background-image: url('images/about/vision.png');">
+      <h4>Our vision</h4>
+      <p>
+        At One of One Real Estate, our vision is to be the leading force in shaping Egypt’s urban landscape through sustainable and innovative development...
+      </p>
+    </div>
+  </div>
+  <div class="card-box">
+    <div class="card-content" style="background-image: url('images/about/values.png');">
+      <h4>Our values</h4>
+      <p>
+        Our core values... integrity, innovation, collaboration and excellence. We believe in transparent dealings, embracing new ideas...
+      </p>
+    </div>
+  </div>
+</div>
 
-              
-                <!-- Mission -->
-                <div class="col-lg-6 col-md-3 col-12 mb-4 px-2">
-                    <div class=" p-4 pt-20px pb-70px"
-                        style="background-image: url('images/about/mission.png'); background-size: cover; background-position: center; height: 100%;">
-                        <h4 class="mb-1" style="color: #EAE4DE;">Our mission</h4>
-                        <p class="small lh-base" style="color: #EAE4DE;">
-                            We aim to create a positive impact in the real estate market, fostering trust and
-                            satisfaction among our stakeholders while contributing to the improvement of our company
-                            communities. Our commitment to integrity and people-centric service sets us apart as a
-                            leader in the real estate scene.
-                        </p>
-                    </div>
-                </div>
 
-                <div class="col-lg-3 col-md-3 col-12 mb-4 px-2">
-                    <div class="p-4 p-5 pb-70px"
-                        style="background-image: url('images/about/vision.png'); background-size: cover; background-position: center; height: 100%;">
-                        <h4 class="mb-3" style="color: #EAE4DE;">Our vision</h4>
-                        <p class="small lh-base" style="color: #EAE4DE;">
-                            At One of One Real Estate, our vision is to be the leading force in shaping Egypt’s urban
-                            landscape through sustainable and innovative development. We aspire to create communities
-                            that enhance the quality of life for our residents and contribute positively to the
-                            environment.
-                        </p>
-                    </div>
-                </div>
 
-                <!-- Values -->
-                <div class="col-lg-3 col-md-3 col-12 mb-4 px-2">
-                    <div class="p-4 p-5 pb-70px"
-                        style="background-image: url('images/about/values.png'); background-size: cover; background-position: center; height: 100%;">
-                        <h4 class="mb-3" style="color: #EAE4DE;">Our values</h4>
-                        <p class="small lh-base" style="color: #EAE4DE;">
-                            Our core values in every step we take are based on integrity, innovation, collaboration and
-                            excellence. We believe in transparent dealings, embracing new ideas, teamwork and
-                            maintaining the highest standards in all our projects.
-                        </p>
-                    </div>
-                </div>
 
-            </div>
         </div>
     </section>
     <!-- End About Philosophy Section -->

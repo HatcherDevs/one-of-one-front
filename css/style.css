@@ -19579,3 +19579,8 @@ footer .footer-navbar .nav-item:last-child a {
       width: 100%;
   }
   }
+
+  .text-justify{
+
+    text-align: justify;
+  }
