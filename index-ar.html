@@ -168,14 +168,15 @@
     </section>
     <!-- End section -->
 
-    <!-- Start Projects Section -->
-    <section dir="rtl" class="p-0 overflow-hidden position-relative" style="background-color: #e6ded5;" id="current_projects"
+
+
+        <!-- Start Projects Section -->
+    <section dir="rtl"  class="p-lg-8 overflow-hidden position-relative" style="background-color: #e6ded5;" id="current_projects"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
         <div class="container-fluid p-0">
             <div class="row g-0 align-items-center">
 
-                <!-- المحتوى النصي -->
-                <div class="col-lg-12 p-8 pb-10 pt-10 xl-p-6 md-p-8 text-start text-lg-start">
+               <div class="col-lg-12 p-8 pb-10 pt-10 xl-p-6 md-p-8 text-start text-lg-start">
                     <div class="row">
                         <div class="col-md-4">
                             <h2 class="fw12lighter text-dark-gray fw-400" style="font-size: 3rem;">المشاريع القائمة 
@@ -192,30 +193,232 @@
                     </div>
                 </div>
 
+
                 <!-- صور المشاريع -->
-                 
-                
+
+                <style>
+                    .current_projects .card {
+                        transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                            opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+                            z-index 0.3s;
+
+                        width: 32.8%;
+                        opacity: 1;
+                        z-index: 1;
+                    }
+
+                    .current_projects:hover .card {
+                        width: 25%;
+                        opacity: 0.7;
+                    }
+
+                    .current_projects .card:hover {
+                        width: 48%;
+                        opacity: 1;
+                        z-index: 2;
+                    }
+
+
+                    @media (min-width: 1200px) {
+                        .current_projects .card {
+                            width: 32.8%;
+                            height: 100%;
+                            display: flex;
+                            justify-content: space-around;
+                            align-items: center;
+                        }
+
+                        .current_projects .card img {
+                            width: 100%;
+                            height: 400px;
+                            object-fit: cover;
+                            object-position: center;
+                            /* border-radius: 10px; */
+                            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+                        }
+
+                        .current_projects .card:hover img {
+                            /* transform: scale(1.03) rotate(-1deg); */
+                        }
+
+                    }
+
+                    @media (max-width: 1100px) and (min-width: 767px) {
+                        .current_projects .card {
+                            width: 33%;
+                            height: 100%;
+                            display: flex;
+                            justify-content: space-around;
+                            align-items: center;
+                        }
+
+                        .current_projects:hover .card {
+                            width: 22%;
+                        }
+
+                        .current_projects .card:hover {
+                            width: 56%;
+                        }
+
+                        .current_projects .card img {
+                            width: 100%;
+                            height: 400px;
+                            object-fit: cover;
+                            object-position: center;
+                            /* border-radius: 10px; */
+                            transition: all 0.3s;
+                        }
+
+                        .current_projects .card:hover img {
+                            transform: scale(1.03) rotate(-1deg);
+                        }
+
+                    }
+
+                    @media (max-width:767px) {
+
+
+                        .mobile-project-image img,
+                        .mobile-project-image {
+                            height: auto !important;
+                        }
+
+
+                        .current_projects .card,
+                        .current_projects:hover .card,
+                        .current_projects .card:hover {
+                            width: 100% !important;
+                            opacity: 1 !important;
+                        }
+
+
+
+
+
+                    }
+
+
+                    .main-title {
+                        position: absolute;
+                        top: 50%;
+                        left: 0;
+                        right: 0;
+                        text-align: center !important;
+                        font-size: 2.2rem;
+                        font-weight: bold;
+                        color: #eedfcd;
+                        z-index: 3;
+                        letter-spacing: 1px;
+                        pointer-events: none;
+                        transition: opacity 0.33s;
+                    }
+
+
+                    .card:hover .main-title,
+                    .card:focus-within .main-title {
+                        opacity: 0;
+                    }
+
+
+                    .card-overlay-custom {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                        background: rgba(30, 23, 18, 0.62);
+                        color: #fff;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        opacity: 0;
+                        transition: opacity 0.33s, filter 0.4s;
+                        /* border-radius: 10px; */
+                        padding: 40px 30px 30px 30px;
+                        pointer-events: none;
+                        z-index: 4;
+                            padding-top: 12%;
+                    }
+
+
+                    .card:hover .card-overlay-custom,
+                    .card:focus-within .card-overlay-custom {
+                        opacity: 1;
+                        pointer-events: all;
+                        filter: blur(0);
+                    }
+
+
+                    .overlay-title {
+                        font-size: 2.5rem;
+                        font-weight: bold;
+                        margin-bottom: 8px;
+                        letter-spacing: 1px;
+                        text-shadow: 0 3px 18px rgba(0, 0, 0, 0.25);
+                    }
+
+                    .overlay-desc {
+                        font-size: 1.15rem;
+                        line-height: 1.6;
+                        font-weight: 400;
+                        margin-bottom: 0;
+                        color: #eedfcd;
+                        text-shadow: 0 1px 6px rgba(0, 0, 0, .18);
+                    }
+                </style>
                 <div class="col-12 p-0 m-0">
                     <div class="row g-0 current_projects" style="display: flex;justify-content: space-between;">
-                        <div class="col-lg-4 col-md-4 col-12 card">
-                            <img src="images/home/projects/project-1.png" class="img-fluid" alt="Project 1">
-                        </div>
-                        <div class="col-lg-4 col-md-4 col-12 card">
+
+
+                          <!-- Mission Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-2.png" class="img-fluid" alt="Project 2">
+                            <h3 class="main-title">Mission</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Mission</h3>
+                                <p class="overlay-desc">Deliver exceptional architectural solutions by integrating
+                                    creativity, quality, and sustainability.</p>
+                            </div>
                         </div>
-                        <div class="col-lg-4 col-md-4 col-12 card">
+
+
+                        <!-- Vision Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
+                            <img src="images/home/projects/project-1.png" class="img-fluid" alt="Project 1">
+                            <h3 class="main-title">Vision</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Vision</h3>
+                                <p class="overlay-desc">To be the leading innovative force in real estate and urban
+                                    development across the region.</p>
+                            </div>
+                        </div>
+                      
+                        <!-- Value Card -->
+                        <div class="col-lg-4 col-md-4 col-12 card position-relative">
                             <img src="images/home/projects/project-3.png" class="img-fluid" alt="Project 3">
+                            <h3 class="main-title">Value</h3>
+                            <div class="card-overlay-custom">
+                                <h3 class="overlay-title">Value</h3>
+                                <p class="overlay-desc">Integrity, customer focus, innovation, and constant improvement
+                                    guide all our work.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
+
+
 
             </div>
         </div>
     </section>
     <!-- End Projects Section -->
 
+
+
     <!-- Start Latest News Section -->
-    <section dir="rtl" class="p-lg-8 bg-light-gray" style="background-color: #e6ded5;"
+    <section dir="rtl" class="p-lg-8 bg-light-gray d-none" style="background-color: #e6ded5;"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
         <div class="container-fluid px-5">
             <div class="row g-0">
@@ -321,14 +524,14 @@
                         </div>
 
                         <ul dir="rtl" class="nav justify-content-center justify-content-md-start flex-wrap">
-                            <li class="nav-item"><a href="about-ar.html" class="nav-link text-white px-4 small">عن الشركة</a></li>
-                            <li class="nav-item"><a href="project-ar.html" class="nav-link text-white px-4 small">المشاريع</a></li>
+                            <li class="nav-item d-none"><a href="about-ar.html" class="nav-link text-white px-4 small">عن الشركة</a></li>
+                            <li class="nav-item d-none"><a href="project-ar.html" class="nav-link text-white px-4 small">المشاريع</a></li>
                             <!-- <li class="nav-item"><a href="#" class="nav-link text-white px-4 small">قوائم العقارات</a></li> -->
-                            <li class="nav-item"><a href="news-and-press-ar.html" class="nav-link text-white px-4 small">الأخبار والصحافة</a>
+                            <li class="nav-item d-none"><a href="news-and-press-ar.html" class="nav-link text-white px-4 small">الأخبار والصحافة</a>
                             </li>
                             <!-- <li class="nav-item"><a href="#" class="nav-link text-white px-4 small">الاستفسارات</a></li> -->
-                            <li class="nav-item"><span class="nav-link text-white px-4 small" style="direction: ltr;">+20216881</span></li>
-                            <li class="nav-item"><a href="contact-us-ar.html" class="nav-link text-white px-4 small">تواصل معنا</a></li>
+                            <li class="nav-item"><span class="nav-link text-white px-4 small" style="direction: ltr;">17444</span></li>
+                            <li class="nav-item d-none"><a href="contact-us-ar.html" class="nav-link text-white px-4 small">تواصل معنا</a></li>
                         </ul>
                     </div>
                 </div>
