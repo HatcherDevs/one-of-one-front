@@ -638,6 +638,32 @@ document.addEventListener('DOMContentLoaded', function() {
             requestAnimationFrame(raf);
         });
 
+
+document.addEventListener('DOMContentLoaded', function() {
+  const video = document.querySelector('video');
+  if (video) {
+    function tryPlay() {
+      if (video.paused || video.ended) {
+        const playPromise = video.play();
+        if (playPromise !== undefined) {
+          playPromise.catch(error => {
+            setTimeout(tryPlay, 500);
+          });
+        }
+      }
+    }
+    tryPlay();
+
+    ['click', 'touchstart', 'scroll'].forEach(evt => {
+      window.addEventListener(evt, function onceHandler() {
+        tryPlay();
+        window.removeEventListener(evt, onceHandler);
+      });
+    });
+  }
+});
+
+
     </script>
 
 </body>
