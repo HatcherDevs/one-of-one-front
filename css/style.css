@@ -6894,6 +6894,7 @@ header.sticky.sticky-active .navbar-brand .default-logo {
   visibility: hidden;
   opacity: 0;
   width: 0;
+  text-align:center;
 }
 header.sticky.sticky-active [data-header-hover=dark] {
   background-color: var(--dark-gray) !important;
@@ -7032,7 +7033,7 @@ header .navbar-brand {
 header .navbar-brand .default-logo {
   visibility: visible;
   opacity: 1;
-  width: auto;
+  width: 80%;
 }
 header .navbar-brand .alt-logo, header .navbar-brand .mobile-logo {
   visibility: hidden;
@@ -19490,8 +19491,9 @@ footer .footer-navbar .nav-item:last-child a {
     padding: 50px 40px;
   }
 }
-.logo img {
-  height: 40px;
+.logo {
+  /* height: 40px; */
+  text-align: center;
 }
 .lang-switch a {
   color: #c2b59b;
@@ -19583,4 +19585,10 @@ footer .footer-navbar .nav-item:last-child a {
   .text-justify{
 
     text-align: justify;
+  }
+
+  @media(max-width:1285px){
+    .one_one_s2 h2{
+      font-size: 42px;
+    }
   }
