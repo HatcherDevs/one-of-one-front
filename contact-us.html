@@ -20,14 +20,14 @@
     <!-- style sheets and font icons  -->
     <link rel="stylesheet" href="css/vendors.min.css" />
     <link rel="stylesheet" href="css/icon.min.css" />
-    <link rel="stylesheet" href="css/style-ar.css" />
+    <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
     <link rel="stylesheet" href="css/barber.css" />
 </head>
 
 <body data-mobile-nav-style="classic">
     <!-- start header -->
-    <header dir="rtl">
+    <header>
         <!-- Sidebar -->
         <div id="sidebar" class="sidebar">
             <!-- <div class="close-btn" id="close-btn">&times;</div>  -->
@@ -67,15 +67,15 @@
             </div>
 
             <div class="logo">
-                <a class="navbar-brand" href="index-ar.html">
-                    <img src="images/logo-black.png?v=1" data-at2x="images/logo-black.png?v=1" alt="" class="default-logo">
-                    <img src="images/logo-black.png?v=1" data-at2x="images/logo-black.png?v=1" alt="" class="alt-logo">
-                    <img src="images/logo-black.png?v=1" data-at2x="images/logo-black.png?v=1" alt="" class="mobile-logo">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" data-at2x="images/logo.png" alt="" class="default-logo">
+                    <img src="images/logo.png" data-at2x="images/logo.png" alt="" class="alt-logo">
+                    <img src="images/logo-black.png" data-at2x="images/logo-black.png" alt="" class="mobile-logo">
                 </a>
             </div>
 
             <div class="lang-switch">
-                <a href="contact-us.html">EN</a> / <a href="#">AR</a>
+                <a href="#">EN</a> / <a href="contact-us-ar.html">AR</a>
             </div>
         </nav>
     </header>
@@ -91,7 +91,7 @@
                     <div class="d-flex flex-column small-screen">
                         <div style="margin-block: auto;"
                             data-anime='{ "translateY": [30, 0], "opacity": [0,1], "duration": 400, "delay": 0, "staggervalue": 200, "easing": "easeOutQuad" }'>
-                            <h1 class="text-white mb-0 text-shadow-extra-large fw-lighter ls-minus-1px">تواصل معنا 
+                            <h1 class="text-white mb-0 text-shadow-extra-large fw-lighter ls-minus-1px">Get in Touch
                             </h1>
                         </div>
                         <!-- start breadcrumb -->
@@ -115,54 +115,57 @@
 
 
     <!-- Start Contact Section -->
-    <section dir="rtl" class="contact-section pt-5 pb-0" style="background-color: #EAE4DE;">
+    <section class="contact-section pt-5 pb-0" style="background-color: #EAE4DE;">
         <div class="container-fluid px-lg-5">
             <div class="g-0 px-lg-4">
                 <!-- Heading -->
-                <h2 class="display-5 fw-semibold mb-2" style="color: #4b3c32;">هل لديك استفسار؟ تواصل معنا </h2>
+                <h2 class="display-5 fw-semibold mb-2" style="color: #4b3c32;">Have a query? Contact us.</h2>
                 <p class="mb-3  fs-22" style="color: #4b3c32;">
-                    لمعرفة المزيد عن خدماتنا، يمكنك التواصل مع أحد ممثلينا عبر:
+                    To discover more about our services, please reach out to our investment team:
                 </p>
 
                 <!-- Contact Info -->
                 <div class="row mb-2">
                     <div class="col-md-6">
-                        <p class="fw-bold" style="color: #4b3c32;">البريد الإلكتروني: xxxx</p>
+                        <p class="fw-bold" style="color: #4b3c32;">
+                            Email: <a href="mailto:marketing@oneofone.com.eg" style="color: #4b3c32; text-decoration: none;">marketing@oneofone.com.eg</a>
+                        </p>
                     </div>
                     <div class="col-md-6">
-                        <p class="fw-bold" style="color: #4b3c32;">رقم الهاتف: xxxx</p>
+                        <p class="fw-bold" style="color: #4b3c32;">Phone: 17444</p>
                     </div>
                 </div>
 
                 <!-- Intro Text -->
-                <p class="mb-3  fs-22" style="color: #4b3c32;">
-                    كما يمكنك ملء البيانات أدناه، وسنقوم بالرد عليك في أقرب وقت ممكن
+                <p class="mb-3 fs-22" style="color: #4b3c32;">
+                    Alternatively, you may submit your inquiries using the form provided below. We will respond
+                    promptly.
                 </p>
 
                 <!-- Contact Form -->
-                <form>
+                <form method="POST" action="send-mail.php">
                     <div class="row mb-4" style="margin-right: 20px;">
                         <div class="col-md-6">
-                            <label class="form-label" style="color: #4b3c32;">الاسم الكامل*</label>
-                            <input type="text" class="form-control border-0 border-bottom rounded-0 bg-transparent"
+                            <label class="form-label" style="color: #4b3c32;">Full name*</label>
+                            <input type="text" name="name" class="form-control border-0 border-bottom rounded-0 bg-transparent"
                                 style="border-color: #4b3c323e!important;" required>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label" style="color: #4b3c32;">رقم الهاتف*</label>
-                            <input type="tel" class="form-control border-0 border-bottom rounded-0 bg-transparent"
+                            <label class="form-label" style="color: #4b3c32;">Phone number*</label>
+                            <input type="tel" name="phone" class="form-control border-0 border-bottom rounded-0 bg-transparent"
                                 style="border-color: #4b3c323e!important;" required>
                         </div>
                     </div>
 
                     <div class="row mb-4" style="margin-right: 20px;">
                         <div class="col-md-6">
-                            <label class="form-label" style="color: #4b3c32;">البريد الإلكتروني*</label>
-                            <input type="email" class="form-control border-0 border-bottom rounded-0 bg-transparent"
+                            <label class="form-label" style="color: #4b3c32;">Email*</label>
+                            <input type="email" name="email" class="form-control border-0 border-bottom rounded-0 bg-transparent"
                                 style="border-color: #4b3c323e!important;" required>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label" style="color: #4b3c32;">رسالتك*</label>
-                            <input type="text" class="form-control border-0 border-bottom rounded-0 bg-transparent"
+                            <label class="form-label" style="color: #4b3c32;">Message*</label>
+                            <input type="text" name="message" class="form-control border-0 border-bottom rounded-0 bg-transparent"
                                 style="border-color: #4b3c323e!important;" required>
                         </div>
                     </div>
@@ -171,7 +174,7 @@
                     <div class="d-flex justify-content-end mt-4">
                         <button type="submit" class="btn fw-lighter d-flex py-2"
                             style="background-color: #4b3c32;color: #fff;width: 120px;justify-content: space-around;">
-                            إرسال <span class="ms-2">&#9664;</span>
+                            Submit <span class="ms-2">&#9654;</span>
                         </button>
                     </div>
                 </form>
@@ -183,12 +186,12 @@
 
 
     <!-- Start Contact Section -->
-    <section dir="rtl" class="contact-section" style="background-color: #EAE4DE;overflow-x: hidden;">
+    <section class="contact-section" style="background-color: #EAE4DE;overflow-x: hidden;">
         <div class="p-0">
             <div class="container-fluid px-lg-5 g-0">
                 <div class="px-lg-4">
                     <!-- Heading -->
-                    <h2 class="display-5 fw-semibold" style="color: #4b3c32;">العنوان</h2>
+                    <h2 class="display-5 fw-semibold" style="color: #4b3c32;">Find us at</h2>
                     <p class="mb-4 fs-22 fw-lighter" style="color: #4b3c32;">
                         Park St. East, B3, Office 3006
                     </p>
@@ -232,39 +235,49 @@
 
                 <!-- Logo -->
                 <div class="col-lg-3 col-md-4 col-12 text-center text-md-center mb-4 mb-md-0">
-                    <div class="container">
+                    <div class="container text-md-start">
                         <img src="images/logo-footer.png" alt="Logo">
                     </div>
                 </div>
 
                 <!-- Navigation Links -->
-                <div class="col-lg-9 col-md-5 col-12 px-4 mb-4 mb-md-0">
-                    <div class="container">
+               <div class="col-lg-9 col-md-5 col-12 ps-4 mb-1 mb-md-0">
+                    <div class="" style="margin-bottom: -55px;">
                         <!-- Social Icons -->
                         <div class="text-center text-md-end px-4 mb-2 mb-md-0">
                             <div class="d-flex justify-content-center justify-content-md-end gap-3">
-                                <a href="#" class="text-tranpirant rounded-circle bg-white"
-                                    style="padding: 4px 10px;"><i class="bi bi-facebook"></i></a>
-                                <a href="#" class="text-tranpirant rounded-circle bg-white"
-                                    style="padding: 4px 10px;"><i class="bi bi-instagram"></i></a>
-                                <a href="#" class="text-tranpirant rounded-circle bg-white"
+                                <a href="https://www.facebook.com/profile.php?id=61574817973761"
+                                    class="text-tranpirant rounded-circle bg-white" style="padding: 4px 10px;"><i
+                                        class="bi bi-facebook"></i></a>
+                                <a href="https://www.instagram.com/oneofonedevelopments?igsh=MTZqbWo2ejh6NnZqNQ%3D%3D&utm_source=qr"
+                                    class="text-tranpirant rounded-circle bg-white" style="padding: 4px 10px;"><i
+                                        class="bi bi-instagram"></i></a>
+                                <a href="https://www.linkedin.com/company/106985477/admin/page-posts/published"
+                                    class="text-tranpirant rounded-circle bg-white " style="padding: 4px 10px;"><i
+                                        class="bi bi-linkedin"></i></a>
+                                <a href="#" class="text-tranpirant rounded-circle bg-white d-none"
                                     style="padding: 4px 10px;"><i class="bi bi-twitter"></i></a>
-                                <a href="#" class="text-tranpirant rounded-circle bg-white"
+                                <a href="#" class="text-tranpirant rounded-circle bg-white d-none"
                                     style="padding: 4px 10px;"><i class="bi bi-tiktok"></i></a>
                             </div>
                         </div>
 
                         <ul class="nav justify-content-center justify-content-md-end flex-wrap">
-                            <li class="nav-item"><a href="about.html" class="nav-link text-white px-4 small">About
+                            <li class="nav-item  d-none"><a href="about.html"
+                                    class="nav-link text-white px-4 small">About
                                     us</a></li>
-                            <li class="nav-item"><a href="project.html" class="nav-link text-white px-4 small">Projects</a></li>
+                            <li class="nav-item  d-none"><a href="project.html"
+                                    class="nav-link text-white px-4 small">Projects</a></li>
                             <!-- <li class="nav-item"><a href="#" class="nav-link text-white px-4 small">Property
                                     Listings</a></li> -->
-                            <li class="nav-item"><a href="news-and-press.html" class="nav-link text-white px-4 small">Press</a>
+                            <li class="nav-item  d-none"><a href="news-and-press.html"
+                                    class="nav-link text-white px-4 small">Press</a>
                             </li>
                             <!-- <li class="nav-item"><a href="#" class="nav-link text-white px-4 small">Inquires</a></li> -->
-                            <li class="nav-item"><span class="nav-link text-white px-4 small" style="direction: ltr;">+20216881</span></li>
-                            <li class="nav-item"><a href="contact-us.html" class="nav-link text-white px-4 small">Contact us</a></li>
+                            <li class="nav-item"><span class="nav-link text-white px-4 small"
+                                    style="direction: ltr;">17444</span></li>
+                            <li class="nav-item "><a href="contact-us.html"
+                                    class="nav-link text-white px-4 small">Contact us</a></li>
                         </ul>
                     </div>
                 </div>
