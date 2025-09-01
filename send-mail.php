@@ -25,7 +25,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         // بيانات المرسل إليه
         $mail->setFrom('oneofone.smtp@gmail.com', 'One Of One Website');
-        $mail->addAddress('nisreen@thisishatch.com');
+        $mail->addAddress('marketing@oneofone.com.eg');
 
         // استقبال بيانات الفورم
         $name = isset($_POST['name']) ? $_POST['name'] : '';
