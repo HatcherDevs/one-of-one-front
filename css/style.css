@@ -19462,7 +19462,7 @@ footer .footer-navbar .nav-item:last-child a {
   gap: 6px;
   padding: 0px;
   z-index: 1000;
-  visibility: hidden;
+  /* visibility: hidden; */
 }
 .menu-toggle span {
   width: 30px;
