@@ -19432,7 +19432,8 @@ footer .footer-navbar .nav-item:last-child a {
 }
 .sidebar .nav-links li {
     padding: 25px 0;
-    border-bottom: 1px solid #ab9f89;
+    /* border-bottom: 1px solid #ab9f89; */
+    color: #0f0e0b;
 }
 .sidebar .nav-links li a {
   color: #000;
