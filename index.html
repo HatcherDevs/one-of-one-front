@@ -25,6 +25,7 @@
     <link rel="stylesheet" href="css/barber.css" />
     <link rel="stylesheet" href="css/homepage.css" />
 
+
 </head>
 
 <body data-mobile-nav-style="classic">
@@ -45,10 +46,13 @@
             <ul class="nav-links">
                 <!-- <li><a href="about.html">About us</a></li> -->
                 <li class="has-submenu">
-                    <a href="project.html" class="projects-toggle">Projects <i class="fas fa-chevron-down"></i></a>
+                    <div class="projects-container">
+                        <a href="project.html" class="projects-link">Projects</a>
+                        <span class="projects-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
                     <ul class="submenu">
-                        <li>East Cairo<span class="project-sub"><a href="project.html">- Grounds</span></a></li>
-                        <li>West Cairo<span class="project-sub"><a href="project.html">- Bridges</span></a></li>
+                        <li>East Cairo<span class="project-sub"><a href="coming-soon.html">- Grounds</span></a></li>
+                        <li>West Cairo<span class="project-sub"><a href="/projects/bridges.html">- Bridges</span></a></li>
                     </ul>
                 </li>
                 <!-- <li><a href="news-and-press.html">Press</a></li> -->
@@ -690,6 +694,7 @@ document.addEventListener('DOMContentLoaded', function() {
             if (projectsToggle && hasSubmenu) {
                 projectsToggle.addEventListener('click', function(e) {
                     e.preventDefault();
+                    e.stopPropagation();
                     hasSubmenu.classList.toggle('active');
                 });
             }

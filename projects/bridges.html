@@ -41,16 +41,19 @@
 
             <ul class="nav-links">
                 <!-- <li><a href="about.html">About us</a></li> -->
-                               <li class="has-submenu">
-                    <a href="project.html" class="projects-toggle">Projects <i class="fas fa-chevron-down"></i></a>
+                      <li class="has-submenu">
+                    <div class="projects-container">
+                        <a href="project.html" class="projects-link">Projects</a>
+                        <span class="projects-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
                     <ul class="submenu">
-                        <li>East Cairo<span class="project-sub"><a href="project.html">- Grounds</span></a></li>
-                        <li>West Cairo<span class="project-sub"><a href="project.html">- Bridges</span></a></li>
+                        <li>East Cairo<span class="project-sub"><a href="../coming-soon.html">- Grounds</span></a></li>
+                        <li>West Cairo<span class="project-sub"><a href="../projects/bridges.html">- Bridges</span></a></li>
                     </ul>
                 </li>
                 <!-- <li><a href="news-and-press.html">Press</a></li> -->
                 <!-- <li><a href="contact-us.html">Inquires</a></li> -->
-                <li><a href="contact-us.html">Contact Us</a></li>
+                <li><a href="../contact-us.html">Contact Us</a></li>
             </ul>
             <div class="social-links">
                 <span>Get in touch</span>
@@ -97,7 +100,7 @@
                     <div class="d-flex flex-column small-screen">
                         <div style="margin-block: auto;"
                             data-anime='{ "translateY": [30, 0], "opacity": [0,1], "duration": 400, "delay": 0, "staggervalue": 200, "easing": "easeOutQuad" }'>
-                            <h1 class="text-white mb-0 text-shadow-extra-large fw-lighter ls-minus-1px">Projects</h1>
+                            <!-- <h1 class="text-white mb-0 text-shadow-extra-large fw-lighter ls-minus-1px">Projects</h1> -->
                         </div>
                         <!-- start breadcrumb -->
                         <!-- <div class="mt-auto justify-content-center breadcrumb breadcrumb-style-01 alt-font text-white">
@@ -367,7 +370,21 @@
             }
         });
     </script>
-
+ <script>
+        // Submenu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectsToggle = document.querySelector('.projects-toggle');
+            const hasSubmenu = document.querySelector('.has-submenu');
+            
+            if (projectsToggle && hasSubmenu) {
+                projectsToggle.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    hasSubmenu.classList.toggle('active');
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>

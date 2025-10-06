@@ -19428,10 +19428,10 @@ footer .footer-navbar .nav-item:last-child a {
 }
 .sidebar .nav-links {
   list-style: none;
-  padding: 0;
+  padding: 33px 0;
 }
 .sidebar .nav-links li {
-    padding: 25px 0;
+    padding: 5px 0;
     /* border-bottom: 1px solid #ab9f89; */
     color: #0f0e0b;
 }
@@ -19594,3 +19594,28 @@ footer .footer-navbar .nav-item:last-child a {
       font-size: 42px;
     }
   }
+
+
+
+     .projects-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+        
+        .projects-link {
+            color: inherit;
+            text-decoration: none;
+            flex-grow: 1;
+        }
+        
+        .projects-toggle {
+            cursor: pointer;
+            padding: 5px;
+            margin-left: 10px;
+        }
+        
+        .projects-toggle:hover {
+            opacity: 0.7;
+        }
