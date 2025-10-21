@@ -42,7 +42,7 @@
             <ul class="nav-links">
                 <!-- <li><a href="about-ar.html">عن الشركة</a></li> -->
                 <li><a href="project-ar.html">المشاريع</a></li>
-                <!-- <li><a href="news-and-press-ar.html">الأخبار والصحافة</a></li> -->
+                <li><a href="pages/news-and-press-ar.html">الأخبار والصحافة</a></li>
                 <!-- <li><a href="contact-us-ar.html">الاستفسارات</a></li> -->
                 <li><a href="contact-us-ar.html">اتصل بنا</a></li>
             </ul>
@@ -419,7 +419,7 @@
 
 
     <!-- Start Latest News Section -->
-    <section dir="rtl" class="p-lg-8 bg-light-gray d-none" style="background-color: #e6ded5;"
+    <section dir="rtl" class="p-lg-8 bg-light-gray" style="background-color: #e6ded5;"
         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
         <div class="container-fluid px-5">
             <div class="row g-0">
@@ -429,61 +429,16 @@
                     <h2 class="fw-400 text-dark-gray" style="font-size: 3rem;">الأخبار</h2>
                 </div>
 
-                <!-- البطاقة 1 -->
-                <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
-                    <div class="card border-0 bg-transparent">
-                        <img src="images/home/news/news-1.png" class="card-img-top rounded" alt="News Image 1">
-                        <div class="card-body px-0">
-                            <p class="mb-1 small text-muted">
-                                <i class="bi bi-calendar3 me-2"></i> نوفمبر ١٠، ٢٠٢٤
-                            </p>
-                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">
-                                لوريم ايبسوم دولار سيت أميت ,كونسيكتيتور أدايبا يسكينج أليايت,سيت دو أيوسمود تيمبور
-                            </h5>
-                            <p class="card-text text-muted small lh-sm">
-                                نكايديديونتيوت لابوري ات دولار ماجنا أليكيوا . يوت انيم أد مينيمار ماجنا أليكيوا . يوت انيم أد مينيم فينايم,كيواس نوستريد…
-                                <a href="#" class="text-decoration-none text-dark-gray">اقرأ المزيد</a>
-                            </p>
-                        </div>
-                    </div>
+                <!-- News Articles Container -->
+                <div id="home-news-container-ar" class="row g-0">
+                    <!-- Articles will be loaded here dynamically -->
                 </div>
 
-                <!-- البطاقة 2 -->
-                <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
-                    <div class="card border-0 bg-transparent">
-                        <img src="images/home/news/news-2.png" class="card-img-top rounded" alt="News Image 1">
-                        <div class="card-body px-0">
-                            <p class="mb-1 small text-muted">
-                                <i class="bi bi-calendar3 me-2"></i> نوفمبر ١٠، ٢٠٢٤
-                            </p>
-                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">
-                                لوريم ايبسوم دولار سيت أميت ,كونسيكتيتور أدايبا يسكينج أليايت,سيت دو أيوسمود تيمبور
-                            </h5>
-                            <p class="card-text text-muted small lh-sm">
-                                نكايديديونتيوت لابوري ات دولار ماجنا أليكيوا . يوت انيم أد مينيمار ماجنا أليكيوا . يوت انيم أد مينيم فينايم,كيواس نوستريد…
-                                <a href="#" class="text-decoration-none text-dark-gray">اقرأ المزيد</a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- البطاقة 3 -->
-                <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
-                    <div class="card border-0 bg-transparent">
-                        <img src="images/home/news/news-3.png" class="card-img-top rounded" alt="News Image 1">
-                        <div class="card-body px-0">
-                            <p class="mb-1 small text-muted">
-                                <i class="bi bi-calendar3 me-2"></i> نوفمبر ١٠، ٢٠٢٤
-                            </p>
-                            <h5 class="card-title text-dark-gray fw-normal sm-fs-22">
-                                لوريم ايبسوم دولار سيت أميت ,كونسيكتيتور أدايبا يسكينج أليايت,سيت دو أيوسمود تيمبور
-                            </h5>
-                            <p class="card-text text-muted small lh-sm">
-                                نكايديديونتيوت لابوري ات دولار ماجنا أليكيوا . يوت انيم أد مينيمار ماجنا أليكيوا . يوت انيم أد مينيم فينايم,كيواس نوستريد…
-                                <a href="#" class="text-decoration-none text-dark-gray">اقرأ المزيد</a>
-                            </p>
-                        </div>
-                    </div>
+                <!-- View More Button -->
+                <div class="col-12 text-center mt-4" id="view-more-container-ar" style="display: none;">
+                    <a href="pages/news-and-press-ar.html" class="btn btn-lg text-white" style="background-color: #B39C75;border-radius: 0;padding: 7px 30px;font-size: 1rem;text-wrap-mode: nowrap;font-weight: 300;">
+                        رؤية المزيد <i class="fa-solid fa-arrow-left ms-2"></i>
+                    </a>
                 </div>
 
             </div>
@@ -557,9 +512,69 @@
     <!-- javascript libraries -->
     <script type="text/javascript" src="js/jquery.js"></script>
     <script type="text/javascript" src="js/vendors.min.js"></script>
+    <script type="text/javascript" src="js/articles-data.js"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js"></script>
+    
+    <script type="text/javascript">
+        // Load latest 3 Arabic news articles on homepage
+        $(document).ready(function() {
+            if (typeof articlesData !== 'undefined') {
+                // Function to convert date to Arabic
+                function convertDateToArabic(englishDate) {
+                    const monthsEn = {
+                        'January': 'يناير', 'February': 'فبراير', 'March': 'مارس',
+                        'April': 'أبريل', 'May': 'مايو', 'June': 'يونيو',
+                        'July': 'يوليو', 'August': 'أغسطس', 'September': 'سبتمبر',
+                        'October': 'أكتوبر', 'November': 'نوفمبر', 'December': 'ديسمبر'
+                    };
+                    const arabicNums = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+                    
+                    let arabicDate = englishDate;
+                    for (let [en, ar] of Object.entries(monthsEn)) {
+                        arabicDate = arabicDate.replace(en, ar);
+                    }
+                    arabicDate = arabicDate.replace(/\d/g, d => arabicNums[d]);
+                    
+                    return arabicDate;
+                }
+                
+                // Get Arabic articles only (IDs: 1, 2, 3, 4, 6, 8, 9, 10)
+                const arabicArticleIds = ['1', '2', '3', '4', '6', '8', '9', '10'];
+                
+                // Show only first 3 articles
+                const displayIds = arabicArticleIds.slice(0, 3);
+                
+                displayIds.forEach((id, index) => {
+                    const article = articlesData[id];
+                    const articleHtml = `
+                        <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
+                            <div class="card border-0 bg-transparent">
+                                <img src="${article.image}" class="card-img-top rounded" alt="${article.title}" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/home/news/news-${index + 1}.png'">
+                                <div class="card-body px-0">
+                                    <p class="mb-1 small text-muted">
+                                        <i class="bi bi-calendar3 me-2"></i> ${convertDateToArabic(article.date)}
+                                    </p>
+                                    <h5 class="card-title text-dark-gray fw-normal sm-fs-22">${article.title}</h5>
+                                    <p class="card-text text-muted small lh-sm">
+                                        ${$(article.content).first().text().substring(0, 150)}...
+                                        <a href="pages/article-details-ar.html?id=${id}" class="text-decoration-none fw-semibold" style="color: #B39C75;">اقرأ المزيد</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    $('#home-news-container-ar').append(articleHtml);
+                });
+                
+                // Show "View More" button if there are more than 3 articles
+                if (arabicArticleIds.length > 3) {
+                    $('#view-more-container-ar').show();
+                }
+            }
+        });
+    </script>
 </body>
 
 </html>
