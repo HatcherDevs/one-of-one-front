@@ -240,8 +240,8 @@
                 $('#article-source-link').attr('href', article.sourceUrl);
 
                 // Load related articles (random 3 English articles only, excluding current)
-                // English article IDs: 5, 7
-                const englishArticleIds = ['5', '7'];
+                // English article IDs: 5, 7, 14
+                const englishArticleIds = ['5', '7', '14'];
                 const allArticleIds = englishArticleIds.filter(id => id != articleId);
                 const shuffled = allArticleIds.sort(() => 0.5 - Math.random());
                 const relatedIds = shuffled.slice(0, 3);
