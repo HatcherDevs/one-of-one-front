@@ -263,7 +263,7 @@ const articlesData = {
             <p>The project was designed in collaboration with Raef Fahmi Architects, featuring open facades and simple architectural details that allow natural light to enter, providing a comfortable and practical environment that combines privacy and vibrancy.</p>
             
             <h3>Grounds Project in New Cairo</h3>
-            <p>Spanning 50 acres in the heart of the 6th of October on the Middle Ring Road, this project is a mixed-use urban community that integrates residential, administrative, and commercial units. The project's master plan was developed in collaboration with the American firm EDSA, while Innovation Design Studio executed the architectural design inspired by biophilic principles that connect people with nature.</p>
+            <p>Spanning 50 acres in the heart of new cairo on the Middle Ring Road, this project is a mixed-use urban community that integrates residential, administrative, and commercial units. The project's master plan was developed in collaboration with the American firm EDSA, while Innovation Design Studio executed the architectural design inspired by biophilic principles that connect people with nature.</p>
             
             <p>The project features a pedestrian-friendly environment and a residential experience that supports wellbeing, with thoughtful integration between commercial spaces and flexible work offices, providing a lifestyle that balances privacy and social connectivity while promoting environmental responsibility and sustainability.</p>
             
