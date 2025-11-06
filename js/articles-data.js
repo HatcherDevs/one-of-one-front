@@ -255,14 +255,14 @@ const articlesData = {
         sourceUrl: 'https://invest-gate.me/news/one-of-one-strengthens-its-presence-in-the-egyptian-market-with-the-launch-of-two-strategic-projects-delivering-integrated-and-human-centric-communities/',
         image: 'https://invest-gate.me/wp-content/uploads/2025/10/IMG-20251022-WA0010-750x500.jpg',
         content: `
-            <p>One of One Urban Development has announced the launch of two new strategic projects in Egypt: "Bridges" in Sheikh Zayed and "Grounds" in the 6th of October City, New Cairo. These projects reflect the company's vision of delivering integrated and innovative communities that place people at the heart of every design, with a focus on sustainability and long-term value.</p>
+            <p>One of One Urban Development has announced the launch of two new strategic projects in Egypt: "Bridges" in Sheikh Zayed and "Grounds" in New Cairo. These projects reflect the company's vision of delivering integrated and innovative communities that place people at the heart of every design, with a focus on sustainability and long-term value.</p>
             
             <h3>Bridges Project in Sheikh Zayed</h3>
             <p>Located on 10 acres along the strategic 26th of July Corridor, this project aims to be a comprehensive hub for business and hospitality. The project comprises more than 200 commercial units and restaurants, 250 medical clinics, and 600 administrative offices, in addition to a full-service hotel catering to business travelers and visitors, and a fully equipped health club.</p>
             
             <p>The project was designed in collaboration with Raef Fahmi Architects, featuring open facades and simple architectural details that allow natural light to enter, providing a comfortable and practical environment that combines privacy and vibrancy.</p>
             
-            <h3>Grounds Project in the 6th of October</h3>
+            <h3>Grounds Project in New Cairo</h3>
             <p>Spanning 50 acres in the heart of the 6th of October on the Middle Ring Road, this project is a mixed-use urban community that integrates residential, administrative, and commercial units. The project's master plan was developed in collaboration with the American firm EDSA, while Innovation Design Studio executed the architectural design inspired by biophilic principles that connect people with nature.</p>
             
             <p>The project features a pedestrian-friendly environment and a residential experience that supports wellbeing, with thoughtful integration between commercial spaces and flexible work offices, providing a lifestyle that balances privacy and social connectivity while promoting environmental responsibility and sustainability.</p>
