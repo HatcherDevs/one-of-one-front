@@ -406,6 +406,25 @@ const articlesData = {
             
             <p>تسعى "وان أوف وان" إلى تقديم رؤية جديدة في مجال التطوير العقاري، تركز على بناء مجتمعات حية تتطور مع مرور الوقت، وتوازن بين رفاهية المعيشة وحيوية الأعمال وسهولة الوصول، مما يعزز الثقة مع المجتمع والمستخدم النهائي.</p>
         `
+    },
+    20: {
+        id: 20,
+        title: 'One of One CEO Participates in IREIS 2025 Summit: Building Beyond Skylines',
+        date: 'January 2025',
+        source: 'One of One',
+        sourceUrl: '#',
+        image: 'https://alalamelyoum.co/wp-content/uploads/2025/09/b46f4256080def3dbf67d015274cac0a.webp',
+        content: `
+            <p>We were honored to have our CEO, Mostafa Salah, participate in the IREIS – International Real Estate & Investment Show 2025 Summit in Ras Al Khaimah, alongside Magued Sherif, CEO of Palm Hills UAE, and Nabil Amasha, CEO and Co-Founder of People and Places, in a thought-provoking discussion moderated by Ahmed Zaki, Director and Co-Founder of THE BOARD CONSULTING.</p>
+            
+            <p>The conversation went beyond real estate, exploring the responsibility developers hold in shaping societies—not just skylines.</p>
+            
+            <p>As discussed, real estate today is about creating destinations that anchor economies, elevate lifestyles, and express national identity.</p>
+            
+            <p>Egypt's journey over the past decade proves that when vision and purpose align, development can redefine what is possible.</p>
+            
+            <p>At One / One, we believe the next chapter belongs to those who build with intention, and who see real estate as an investment in people, culture, and continuity.</p>
+        `
     }
 };
 

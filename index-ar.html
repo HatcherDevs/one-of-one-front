@@ -41,7 +41,16 @@
 
             <ul class="nav-links">
                 <!-- <li><a href="about-ar.html">عن الشركة</a></li> -->
-                <li><a href="project-ar.html">المشاريع</a></li>
+                <li class="has-submenu">
+                    <div class="projects-container">
+                        <a href="#" class="projects-link">المشاريع</a>
+                        <span class="projects-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <ul class="submenu">
+                        <li style="color: #000;">شرق القاهرة<span class="project-sub"><a href="./coming-soon-ar.html">- Grounds</span></a></li>
+                        <li style="color: #000;">غرب القاهرة<span class="project-sub"><a href="./projects/bridges-ar.html">- Bridges</span></a></li>
+                    </ul>
+                </li>
                 <li><a href="pages/news-and-press-ar.html">الأخبار والصحافة</a></li>
                 <!-- <li><a href="contact-us-ar.html">الاستفسارات</a></li> -->
                 <li><a href="contact-us-ar.html">اتصل بنا</a></li>
@@ -184,14 +193,15 @@
                             </h2>
                         </div>
                         <div class="col-md-8">
-                            <h4 class=" text-dark-gray">الشيخ زايد</h4>
+                            <h4 class=" text-dark-gray">Bridges، الشيخ زايد</h4>
                             <p class="text-muted fs-20 small ">
-                                في قلب الشيخ زايد، وعلى امتداد محور 26 يوليو الحيوي، يمتد مشروعنا على مساحة 9.1 فدان في موقع استراتيجي فريد، ليشكل إضافة نوعية إلى أحد أكثر أحياء غرب القاهرة تطوراً ونمواً.
+                                مشروع تجاري ومعيشي متكامل في قلب الشيخ زايد، يجمع بين الفخامة والحيوية، ويقدّم وجهة عصرية تحتضن التجزئة والمطاعم والمكاتب في بيئة نابضة بالحياة.
                             </p>
 
-                            <h4 class="text-dark-gray mb-2 mt-4">التجمع السادس</h4>
+                            <h4 class="text-dark-gray mb-2 mt-4">Grounds، القاهرة الجديدة</h4>
                             <p class="text-muted fs-20 small ">
- مجتمع مستدام وحيوي يقع في القاهرة الجديدة يمزج بين الطبيعة ونمط الحياة العصري من خلال تصميم مستدام وتخطيط عمراني متطور.                            </p> 
+                                مجمع عصري مستدام، يحتفي بجمال الطبيعة والإبداع المعماري، ليقدّم أسلوب حياة متوازن ينسجم فيه الإنسان مع محيطه، وتتناغم فيه الراحة مع الاستدامة في كل تفصيل.
+                            </p> 
                         </div>
                     </div>
                 </div>
@@ -572,6 +582,22 @@
                 if (arabicArticleIds.length > 3) {
                     $('#view-more-container-ar').show();
                 }
+            }
+        });
+    </script>
+
+    <script>
+        // Submenu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectsToggle = document.querySelector('.projects-toggle');
+            const hasSubmenu = document.querySelector('.has-submenu');
+            
+            if (projectsToggle && hasSubmenu) {
+                projectsToggle.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    hasSubmenu.classList.toggle('active');
+                });
             }
         });
     </script>
