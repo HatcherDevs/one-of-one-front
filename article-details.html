@@ -227,9 +227,25 @@
             $('#en-link').attr('href', `article-details.html?id=${articleId}`);
             $('#ar-link').attr('href', `pages/article-details-ar.html?id=${articleId}`);
 
-            if (articleId && articlesData[articleId]) {
-                const article = articlesData[articleId];
-
+            // Check if articlesData is loaded
+            if (typeof articlesData === 'undefined') {
+                console.error('articlesData is not loaded');
+                $('#article-content').html('<p class="text-center">خطأ في تحميل البيانات</p>');
+                return;
+            }
+            
+            // Debug: Log available article IDs
+            if (articleId === '21') {
+                console.log('Looking for article 21');
+                console.log('Available keys:', Object.keys(articlesData));
+                console.log('articlesData["21"]:', articlesData["21"]);
+                console.log('articlesData[21]:', articlesData[21]);
+            }
+            
+            // Try to get article with string or number key
+            const article = articlesData[articleId] || articlesData[parseInt(articleId)];
+            
+            if (articleId && article) {
                 // Load article data
                 $('#article-title').text(article.title);
                 $('#article-date').text(article.date);
