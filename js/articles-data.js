@@ -413,7 +413,7 @@ const articlesData = {
         date: 'January 2025',
         source: 'One of One',
         sourceUrl: '#',
-        image: 'https://alalamelyoum.co/wp-content/uploads/2025/09/b46f4256080def3dbf67d015274cac0a.webp',
+        image: 'images/news/DSC02301.JPG',
         content: `
             <p>We were honored to have our CEO, Mostafa Salah, participate in the IREIS – International Real Estate & Investment Show 2025 Summit in Ras Al Khaimah, alongside Magued Sherif, CEO of Palm Hills UAE, and Nabil Amasha, CEO and Co-Founder of People and Places, in a thought-provoking discussion moderated by Ahmed Zaki, Director and Co-Founder of THE BOARD CONSULTING.</p>
             
