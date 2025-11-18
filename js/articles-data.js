@@ -407,8 +407,8 @@ const articlesData = {
             <p>تسعى "وان أوف وان" إلى تقديم رؤية جديدة في مجال التطوير العقاري، تركز على بناء مجتمعات حية تتطور مع مرور الوقت، وتوازن بين رفاهية المعيشة وحيوية الأعمال وسهولة الوصول، مما يعزز الثقة مع المجتمع والمستخدم النهائي.</p>
         `
     },
-    20: {
-        id: 20,
+    21: {
+        id: 21,
         title: 'One of One CEO Participates in IREIS 2025 Summit: Building Beyond Skylines',
         date: 'January 2025',
         source: 'One of One',

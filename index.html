@@ -587,16 +587,16 @@ document.addEventListener('DOMContentLoaded', function() {
         // Load latest 3 English news articles on homepage
         $(document).ready(function() {
             if (typeof articlesData !== 'undefined') {
-                // Get English articles only (IDs: 20, 14, 5, 7)
-                const englishArticleIds = ['20', '14', '5', '7'];
+                // Get English articles only (IDs: 21, 14, 5, 7)
+                const englishArticleIds = ['21', '14', '5', '7'];
                 
                 // Show only first 3 English articles (or all if less than 3)
                 const displayIds = englishArticleIds.slice(0, 3);
                 
                 displayIds.forEach((id, index) => {
                     const article = articlesData[id];
-                    // Add cache busting for article 20
-                    const imageSrc = id === '20' ? `${article.image}?v=${Date.now()}` : article.image;
+                    // Add cache busting for article 21
+                    const imageSrc = id === '21' ? `${article.image}?v=${Date.now()}` : article.image;
                     const articleHtml = `
                         <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
                             <div class="card border-0 bg-transparent">
