@@ -234,7 +234,9 @@
                 $('#article-title').text(article.title);
                 $('#article-date').text(article.date);
                 $('#article-source').text(article.source);
-                $('#article-image').attr('src', article.image);
+                // Add cache busting for article 20
+                const imageSrc = articleId === '20' ? `${article.image}?v=${Date.now()}` : article.image;
+                $('#article-image').attr('src', imageSrc);
                 $('#article-image').attr('alt', article.title);
                 $('#article-content').html(article.content);
                 $('#article-source-link').attr('href', article.sourceUrl);
