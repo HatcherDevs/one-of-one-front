@@ -307,7 +307,7 @@
     <!-- javascript libraries -->
     <script type="text/javascript" src="js/jquery.js"></script>
     <script type="text/javascript" src="js/vendors.min.js"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20250121"></script>
+    <script type="text/javascript" src="js/articles-data.js?v=20250122"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js"></script>
@@ -340,7 +340,7 @@
                     const featuredId = englishArticleIds[0];
                     const featuredArticle = articlesData[featuredId];
                     if (featuredArticle) {
-                        const featuredImageSrc = (featuredId === '21' || featuredId === '22') ? `${featuredArticle.image}?v=202501` : featuredArticle.image;
+                        const featuredImageSrc = (featuredId === '21' || featuredId === '22') ? `${featuredArticle.image}?v=20250122` : featuredArticle.image;
                         const featuredHtml = `
                             <a href="article-details.html?id=${featuredId}" class="position-relative d-block text-decoration-none">
                                 <img src="${featuredImageSrc}" alt="${featuredArticle.title}" style="width: 100%;margin-bottom: 0px;height: 500px;object-fit: cover;object-position: top;" data-no-retina="" onerror="this.src='images/news/Mask Group 20.png'">
@@ -362,7 +362,7 @@
                 englishArticleIds.forEach((id, index) => {
                     const article = articlesData[id];
                     if (article) {
-                        const imageSrc = (id === '21' || id === '22') ? `${article.image}?v=202501` : article.image;
+                        const imageSrc = (id === '21' || id === '22') ? `${article.image}?v=20250122` : article.image;
                         const articleHtml = `
                             <div href="#" class="col-lg-4 col-md-6">
                                 <a href="article-details.html?id=${id}" class="card border-0 bg-transparent ">
