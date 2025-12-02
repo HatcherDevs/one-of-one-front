@@ -410,7 +410,7 @@ const articlesData = {
     21: {
         id: 21,
         title: 'One of One CEO Participates in IREIS 2025 Summit: Building Beyond Skylines',
-        date: 'January 2025',
+        date: '31 Oct. 2025',
         source: 'One of One',
         sourceUrl: '#',
         image: 'images/news/DSC02301.JPG',
@@ -424,6 +424,23 @@ const articlesData = {
             <p>Egypt's journey over the past decade proves that when vision and purpose align, development can redefine what is possible.</p>
             
             <p>At One / One, we believe the next chapter belongs to those who build with intention, and who see real estate as an investment in people, culture, and continuity.</p>
+        `
+    },
+    22: {
+        id: 22,
+        title: 'Bridges Selection Day Achieves Strong On-Ground Sales',
+        date: '22 November 2025',
+        source: 'One of One',
+        sourceUrl: '#',
+        image: 'images/news/BridgesSelectionDay.jpeg',
+        content: `
+            <p>On 22 November 2025, we proudly hosted the Selection Day event for our Bridges Commercial Project at One of One's Townhall, marking a major milestone as we opened the project's offerings to our customers for the first time. The event welcomed a distinguished group of invited clients who had the exclusive opportunity to explore available units, review the masterplan, and engage directly with our sales team.</p>
+            
+            <p>A key highlight of the day was that customers were able to make transactions and secure their units on the spot. With full access to detailed information, tailored consultations, and live availability updates, many attendees proceeded with immediate bookings and purchases, reflecting strong market appetite and confidence in the project's value.</p>
+            
+            <p>The atmosphere throughout the day was dynamic and engaging, supported by our dedicated teams who ensured a seamless selection and transaction experience. The impressive volume of on-ground sales further reinforces Bridges as a flagship commercial destination poised for exceptional performance.</p>
+            
+            <p>The Selection Day concluded with outstanding results, celebrating both a successful launch milestone and the beginning of a vibrant commercial community within Bridges.</p>
         `
     }
 };

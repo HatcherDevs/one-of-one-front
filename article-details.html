@@ -37,7 +37,16 @@
 
             <ul class="nav-links">
                 <!-- <li><a href="about.html">About us</a></li> -->
-                <li><a href="project.html">Projects</a></li>
+                <li class="has-submenu">
+                    <div class="projects-container">
+                        <a href="#" class="projects-link">Projects</a>
+                        <span class="projects-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <ul class="submenu">
+                        <li>East Cairo<span class="project-sub"><a href="./coming-soon.html">- Grounds</span></a></li>
+                        <li>West Cairo<span class="project-sub"><a href="./projects/bridges.html">- Bridges</span></a></li>
+                    </ul>
+                </li>
                 <li><a href="news-and-press.html">Press</a></li>
                 <li><a href="contact-us.html">Contact Us</a></li>
             </ul>
@@ -250,16 +259,16 @@
                 $('#article-title').text(article.title);
                 $('#article-date').text(article.date);
                 $('#article-source').text(article.source);
-                // Add cache busting for article 21
-                const imageSrc = articleId === '21' ? `${article.image}?v=${Date.now()}` : article.image;
+                // Add cache busting for articles 21 and 22
+                const imageSrc = (articleId === '21' || articleId === '22') ? `${article.image}?v=${Date.now()}` : article.image;
                 $('#article-image').attr('src', imageSrc);
                 $('#article-image').attr('alt', article.title);
                 $('#article-content').html(article.content);
                 $('#article-source-link').attr('href', article.sourceUrl);
 
                 // Load related articles (random 3 English articles only, excluding current)
-                // English article IDs: 5, 7, 14
-                const englishArticleIds = ['5', '7', '14', '21'];
+                // English article IDs: 5, 7, 14, 21, 22
+                const englishArticleIds = ['5', '7', '14', '21', '22'];
                 const allArticleIds = englishArticleIds.filter(id => id != articleId);
                 const shuffled = allArticleIds.sort(() => 0.5 - Math.random());
                 const relatedIds = shuffled.slice(0, 3);
@@ -289,6 +298,22 @@
         });
     </script>
     <script type="text/javascript" src="js/main.js"></script>
+    
+    <script>
+        // Submenu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectsToggle = document.querySelector('.projects-toggle');
+            const hasSubmenu = document.querySelector('.has-submenu');
+            
+            if (projectsToggle && hasSubmenu) {
+                projectsToggle.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    hasSubmenu.classList.toggle('active');
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>

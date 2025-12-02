@@ -37,8 +37,18 @@
 
             <ul class="nav-links">
                 <!-- <li><a href="about-ar.html">عن الشركة</a></li> -->
-                <li><a href="../project-ar.html">المشاريع</a></li>
+                <li class="has-submenu">
+                    <div class="projects-container">
+                        <a href="#" class="projects-link">المشاريع</a>
+                        <span class="projects-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <ul class="submenu">
+                        <li style="color: #000;">شرق القاهرة<span class="project-sub"><a href="../coming-soon-ar.html">- Grounds</span></a></li>
+                        <li style="color: #000;">غرب القاهرة<span class="project-sub"><a href="../projects/bridges-ar.html">- Bridges</span></a></li>
+                    </ul>
+                </li>
                 <li><a href="news-and-press-ar.html">الأخبار والصحافة</a></li>
+                <!-- <li><a href="../contact-us-ar.html">الاستفسارات</a></li> -->
                 <li><a href="../contact-us-ar.html">اتصل بنا</a></li>
             </ul>
             <div class="social-links">
@@ -297,6 +307,22 @@
         });
     </script>
     <script type="text/javascript" src="../js/main.js"></script>
+    
+    <script>
+        // Submenu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectsToggle = document.querySelector('.projects-toggle');
+            const hasSubmenu = document.querySelector('.has-submenu');
+            
+            if (projectsToggle && hasSubmenu) {
+                projectsToggle.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    hasSubmenu.classList.toggle('active');
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>

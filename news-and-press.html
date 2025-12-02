@@ -41,7 +41,16 @@
 
             <ul class="nav-links">
                 <!-- <li><a href="about.html">About us</a></li> -->
-                <li><a href="project.html">Projects</a></li>
+                <li class="has-submenu">
+                    <div class="projects-container">
+                        <a href="#" class="projects-link">Projects</a>
+                        <span class="projects-toggle"><i class="fas fa-chevron-down"></i></span>
+                    </div>
+                    <ul class="submenu">
+                        <li>East Cairo<span class="project-sub"><a href="./coming-soon.html">- Grounds</span></a></li>
+                        <li>West Cairo<span class="project-sub"><a href="./projects/bridges.html">- Bridges</span></a></li>
+                    </ul>
+                </li>
                 <li><a href="news-and-press.html">Press</a></li>
                 <!-- <li><a href="contact-us.html">Inquires</a></li> -->
                 <li><a href="contact-us.html">Contact Us</a></li>
@@ -102,17 +111,9 @@
                      latest News
                 </h2>
 
-                <a href="article-details.html?id=21" class="position-relative d-block text-decoration-none">
-                    <img src="images/news/DSC02301.JPG?v=202501" alt="One of One CEO Participates in IREIS 2025 Summit" style="width: 100%;margin-bottom: 0px;height: 500px;object-fit: cover;object-position: top;" data-no-retina="" onerror="this.src='images/news/Mask Group 20.png'">
-                    <div class="position-absolute bottom-0 w-100 p-lg-4 p-2" style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
-                        <h3 style="color: #fff;line-height: 1.0;" class="sm-mb-10px m-0 pb-2 xs-fs-15 fs-40 fw-semibold w-80">
-                            One of One CEO Participates in IREIS 2025 Summit: Building Beyond Skylines</h3>
-                       
-                        <p style="color: #fff;" class="mb-0 xs-fs-12 fs-20 fw-lighter w-100 lh-base">
-                            We were honored to have our CEO, Mostafa Salah, participate in the IREIS – International Real Estate & Investment Show 2025 Summit in Ras Al Khaimah, alongside Magued Sherif, CEO of Palm Hills UAE, and Nabil Amasha, CEO and Co-Founder of People and Places.
-                        </p>
-                    </div>
-                </a>
+                <div id="featured-article-container">
+                    <!-- Featured article will be loaded here dynamically -->
+                </div>
 
             </div>
 
@@ -127,57 +128,8 @@
             <div class="g-0 px-lg-4">
                 <h2 class="text-muted mb-2 fs-1  ">Latest posts</h2>
 
-                <div class="row g-4">
-                    <!-- Post Card - New Invest-Gate Article -->
-                    <div href="#" class="col-lg-4 col-md-6">
-                        <a href="article-details.html?id=21" class="card border-0 bg-transparent ">
-                            <img src="images/news/DSC02301.JPG?v=202501" alt="One of One CEO Participates in IREIS 2025 Summit" class="w-100 mb-3" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/news/post-1.png'">
-                            <div class="text-muted small mb-1">
-                                <i class="fa-solid fa-calendar"></i> January 2025
-                            </div>
-                            <h5 class="text-dark xs-fs-20 fw-lighter mb-2 pt-2" style="border-top: 1.7px solid #707070;">One of One CEO Participates in IREIS 2025 Summit: Building Beyond Skylines</h5>
-                            <p class="text-secondary small  mb-0 lh-base">
-                                We were honored to have our CEO, Mostafa Salah, participate in the IREIS – International Real Estate & Investment Show 2025 Summit in Ras Al Khaimah, alongside Magued Sherif, CEO of Palm Hills UAE...
-                                <a href="article-details.html?id=21" class="text-decoration-none fw-semibold" style="color: #B39C75;">Read
-                                    more</a>
-                            </p>
-                        </a>
-                    </div>
-
-                    <!-- Post Card - Invest-Gate EN -->
-                    <div href="#" class="col-lg-4 col-md-6">
-                        <a href="article-details.html?id=5" class="card border-0 bg-transparent ">
-                            <img src="https://invest-gate.me/wp-content/uploads/2025/09/IMG-20250908-WA0003-750x500.jpg" alt="One of One Launches" class="w-100 mb-3" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/news/post-2.png'">
-                            <div class="text-muted small mb-1">
-                                <i class="fa-solid fa-calendar"></i> September 8, 2025
-                            </div>
-                            <h5 class="text-dark xs-fs-20 fw-lighter mb-2 pt-2" style="border-top: 1.7px solid #707070;">One of One Officially Launches in The Egyptian Market with Four Strategic Land Plots</h5>
-                            <p class="text-secondary small  mb-0 lh-base">
-                                One of One Urban Development announces its official launch in the Egyptian market, backed by an investment portfolio exceeding EGP 150 billion, with a clear objective to redefine urban development concepts...
-                                <a href="article-details.html?id=5" class="text-decoration-none fw-semibold" style="color: #B39C75;">Read
-                                    more</a>
-                            </p>
-                        </a>
-                    </div>
-
-                    <!-- Post Card - Zawya -->
-                    <div href="#" class="col-lg-4 col-md-6">
-                        <a href="article-details.html?id=7" class="card border-0 bg-transparent ">
-                            <img src="https://alalamelyoum.co/wp-content/uploads/2025/09/b46f4256080def3dbf67d015274cac0a.webp" alt="One of One - Zawya" class="w-100 mb-3" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/news/post-1.png'">
-                            <div class="text-muted small mb-1">
-                                <i class="fa-solid fa-calendar"></i> September 8, 2025
-                            </div>
-                            <h5 class="text-dark xs-fs-20 fw-lighter mb-2 pt-2" style="border-top: 1.7px solid #707070;">One of One Officially Launches in Egyptian Market - Zawya Press Release</h5>
-                            <p class="text-secondary small  mb-0 lh-base">
-                                One of One Urban Development announces its official launch in the Egyptian market with a portfolio of four strategic land plots across east and west Cairo, backed by investments exceeding EGP 150 billion...
-                                <a href="article-details.html?id=7" class="text-decoration-none fw-semibold" style="color: #B39C75;">Read
-                                    more</a>
-                            </p>
-                        </a>
-                    </div>
-
-               
-
+                <div class="row g-4" id="articles-container">
+                    <!-- Articles will be loaded here dynamically -->
                 </div>
 
                 <!-- Pagination -->
@@ -359,6 +311,80 @@
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js"></script>
+    
+    <script>
+        // Submenu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectsToggle = document.querySelector('.projects-toggle');
+            const hasSubmenu = document.querySelector('.has-submenu');
+            
+            if (projectsToggle && hasSubmenu) {
+                projectsToggle.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    hasSubmenu.classList.toggle('active');
+                });
+            }
+        });
+    </script>
+    
+    <script type="text/javascript">
+        // Load all English articles on news-and-press page
+        $(document).ready(function() {
+            if (typeof articlesData !== 'undefined') {
+                // Get all English articles (IDs: 22, 21, 14, 5, 7)
+                const englishArticleIds = ['22', '21', '14', '5', '7'];
+                
+                // Load featured article (first article)
+                if (englishArticleIds.length > 0) {
+                    const featuredId = englishArticleIds[0];
+                    const featuredArticle = articlesData[featuredId];
+                    if (featuredArticle) {
+                        const featuredImageSrc = (featuredId === '21' || featuredId === '22') ? `${featuredArticle.image}?v=202501` : featuredArticle.image;
+                        const featuredHtml = `
+                            <a href="article-details.html?id=${featuredId}" class="position-relative d-block text-decoration-none">
+                                <img src="${featuredImageSrc}" alt="${featuredArticle.title}" style="width: 100%;margin-bottom: 0px;height: 500px;object-fit: cover;object-position: top;" data-no-retina="" onerror="this.src='images/news/Mask Group 20.png'">
+                                <div class="position-absolute bottom-0 w-100 p-lg-4 p-2" style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);">
+                                    <h3 style="color: #fff;line-height: 1.0;" class="sm-mb-10px m-0 pb-2 xs-fs-15 fs-40 fw-semibold w-80">
+                                        ${featuredArticle.title}</h3>
+                                   
+                                    <p style="color: #fff;" class="mb-0 xs-fs-12 fs-20 fw-lighter w-100 lh-base">
+                                        ${$(featuredArticle.content).first().text().substring(0, 200)}...
+                                    </p>
+                                </div>
+                            </a>
+                        `;
+                        $('#featured-article-container').html(featuredHtml);
+                    }
+                }
+                
+                // Load all articles in Latest posts section
+                englishArticleIds.forEach((id, index) => {
+                    const article = articlesData[id];
+                    if (article) {
+                        const imageSrc = (id === '21' || id === '22') ? `${article.image}?v=202501` : article.image;
+                        const articleHtml = `
+                            <div href="#" class="col-lg-4 col-md-6">
+                                <a href="article-details.html?id=${id}" class="card border-0 bg-transparent ">
+                                    <img src="${imageSrc}" alt="${article.title}" class="w-100 mb-3" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/news/post-${(index % 3) + 1}.png'">
+                                    <div class="text-muted small mb-1">
+                                        <i class="fa-solid fa-calendar"></i> ${article.date}
+                                    </div>
+                                    <h5 class="text-dark xs-fs-20 fw-lighter mb-2 pt-2" style="border-top: 1.7px solid #707070;">${article.title}</h5>
+                                    <p class="text-secondary small  mb-0 lh-base">
+                                        ${$(article.content).first().text().substring(0, 150)}...
+                                        <a href="article-details.html?id=${id}" class="text-decoration-none fw-semibold" style="color: #B39C75;">Read
+                                            more</a>
+                                    </p>
+                                </a>
+                            </div>
+                        `;
+                        $('#articles-container').append(articleHtml);
+                    }
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>
