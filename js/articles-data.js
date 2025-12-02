@@ -410,7 +410,7 @@ const articlesData = {
     21: {
         id: 21,
         title: 'One of One CEO Participates in IREIS 2025 Summit: Building Beyond Skylines',
-        date: '31 Oct. 2025',
+        date: '31 October 2025',
         source: 'One of One',
         sourceUrl: '#',
         image: 'images/news/DSC02301.JPG',
