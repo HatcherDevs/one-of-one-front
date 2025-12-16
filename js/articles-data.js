@@ -442,6 +442,25 @@ const articlesData = {
             
             <p>The Selection Day concluded with outstanding results, celebrating both a successful launch milestone and the beginning of a vibrant commercial community within Bridges.</p>
         `
+    },
+    23: {
+        id: 23,
+        title: 'One of One Wins Creative Brand Communication Award at Invest-Gate ACE Awards 2025',
+        date: 'December 11, 2025',
+        source: 'Invest-Gate',
+        sourceUrl: 'https://invest-gate.me/news/one-of-one-wins-creative-brand-communication-award-at-invest-gate-ace-awards-2025/',
+        image: 'https://invest-gate.me/wp-content/uploads/2025/12/EFAFBDAB-8FF9-46EC-9AF1-96993664EBB9-562x500.jpeg',
+        content: `
+            <p>In a new affirmation of its growing influence in Egypt's real estate market, One of One has received the Creative Brand Communication Award during the second edition of the Invest-Gate ACE Awards 2025. The recognition highlights the company's success in delivering a unified and innovative communication strategy that translates its "One of a Kind" philosophy into a strong visual identity and impactful advertising campaigns. The award further reinforces the company's leadership not only in execution excellence but also in the depth and creativity of how it engages with the market and its customers, Invest-Gate reports.</p>
+            
+            <p>The award serves as a clear testament that One of One's visual identity adheres to the highest global evaluation standards. A distinguished judging panel of local and international experts assessed the visual identities and marketing efforts of competing companies based on strict criteria, including innovative design, effectiveness of advertising and social media campaigns, and consistency of brand identity. One of One's brand excellence stood out through its balanced color palette, expressive logo, and high-quality visual content—videos and imagery—that collectively convey a modern, innovative, and serene aesthetic. This achievement confirms that the company's philosophy—"real estate is not just a building, but a human experience designed to be exceptional"—has been successfully transformed into a creative communication ecosystem aligned with international benchmarks and reflective of its commitment to distinctive quality across every touchpoint.</p>
+            
+            <p>Commenting on the win, Mr. Mostafa Salah, CEO and Board Member of One of One, said: "This recognition is the result of a deep vision and the commitment of an exceptional team. Winning the Creative Brand Communication Award is an acknowledgment of the power behind our brand and the strategic planning we put in place from day one to translate our vision into an outstanding visual identity. We believe that innovation in messaging is just as important as innovation in construction, as we prioritize a future-focused vision that places people at the heart of growth to create a fully integrated, precisely designed living experience."</p>
+            
+            <p>He added: "This achievement reflects the strength of our team, whose talent we empower and refine so they can redefine the real estate experience in Egypt and craft timeless destinations that resonate with a new generation seeking authenticity and excellence in every detail."</p>
+            
+            <p>The award underscores the core idea behind One of One: that every individual and every place is inherently unique. The company's visual identity has successfully communicated this philosophy, reinforcing its approach to redefining the future of urban development in Egypt. One of One continues to develop distinctive projects that integrate architectural elegance, operational efficiency, and environmental sustainability—guided by its DNA philosophy and design principles—positioning the company as a developer that brings a new concept of individuality and precision to modern living.</p>
+        `
     }
 };
 
