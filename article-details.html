@@ -17,11 +17,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- style sheets and font icons  -->
-    <link rel="stylesheet" href="css/vendors.min.css?v=20250123" />
-    <link rel="stylesheet" href="css/icon.min.css?v=20250123" />
-    <link rel="stylesheet" href="css/style.css?v=20250123" />
-    <link rel="stylesheet" href="css/responsive.css?v=20250123" />
-    <link rel="stylesheet" href="css/barber.css?v=20250123" />
+    <script>
+        // Add timestamp to prevent caching
+        var cacheBuster = '?v=' + Date.now();
+        document.write('<link rel="stylesheet" href="css/vendors.min.css' + cacheBuster + '" />');
+        document.write('<link rel="stylesheet" href="css/icon.min.css' + cacheBuster + '" />');
+        document.write('<link rel="stylesheet" href="css/style.css' + cacheBuster + '" />');
+        document.write('<link rel="stylesheet" href="css/responsive.css' + cacheBuster + '" />');
+        document.write('<link rel="stylesheet" href="css/barber.css' + cacheBuster + '" />');
+    </script>
 </head>
 
 <body data-mobile-nav-style="classic">
@@ -223,9 +227,13 @@
     <!-- End Footer Section -->
 
     <!-- javascript libraries -->
-    <script type="text/javascript" src="js/jquery.js?v=20250123"></script>
-    <script type="text/javascript" src="js/vendors.min.js?v=20250123"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20250123"></script>
+    <script>
+        // Add timestamp to prevent caching
+        var cacheBuster = '?v=' + Date.now();
+        document.write('<script type="text/javascript" src="js/jquery.js' + cacheBuster + '"><\/script>');
+        document.write('<script type="text/javascript" src="js/vendors.min.js' + cacheBuster + '"><\/script>');
+        document.write('<script type="text/javascript" src="js/articles-data.js' + cacheBuster + '"><\/script>');
+    </script>
     <script type="text/javascript">
         $(document).ready(function() {
             // Get article ID from URL
@@ -259,8 +267,8 @@
                 $('#article-title').text(article.title);
                 $('#article-date').text(article.date);
                 $('#article-source').text(article.source);
-                // Add cache busting for articles 21 and 22
-                const imageSrc = (articleId === '21' || articleId === '22') ? `${article.image}?v=${Date.now()}` : article.image;
+                // Add cache busting for articles 21, 22, and 23 with dynamic timestamp
+                const imageSrc = (articleId === '21' || articleId === '22' || articleId === '23') ? `${article.image}?v=${Date.now()}` : article.image;
                 $('#article-image').attr('src', imageSrc);
                 $('#article-image').attr('alt', article.title);
                 $('#article-content').html(article.content);
@@ -297,7 +305,10 @@
             }
         });
     </script>
-    <script type="text/javascript" src="js/main.js?v=20250123"></script>
+    <script>
+        var cacheBuster = '?v=' + Date.now();
+        document.write('<script type="text/javascript" src="js/main.js' + cacheBuster + '"><\/script>');
+    </script>
     
     <script>
         // Submenu functionality
