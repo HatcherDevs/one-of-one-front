@@ -446,7 +446,7 @@ const articlesData = {
     23: {
         id: 23,
         title: 'One of One Wins Creative Brand Communication Award at Invest-Gate ACE Awards 2025',
-        date: 'December 11, 2025',
+        date: 'December 10, 2025',
         source: 'Invest-Gate',
         sourceUrl: 'https://invest-gate.me/news/one-of-one-wins-creative-brand-communication-award-at-invest-gate-ace-awards-2025/',
         image: 'https://invest-gate.me/wp-content/uploads/2025/12/EFAFBDAB-8FF9-46EC-9AF1-96993664EBB9-562x500.jpeg',
