@@ -461,6 +461,25 @@ const articlesData = {
             
             <p>The award underscores the core idea behind One of One: that every individual and every place is inherently unique. The company's visual identity has successfully communicated this philosophy, reinforcing its approach to redefining the future of urban development in Egypt. One of One continues to develop distinctive projects that integrate architectural elegance, operational efficiency, and environmental sustainability—guided by its DNA philosophy and design principles—positioning the company as a developer that brings a new concept of individuality and precision to modern living.</p>
         `
+    },
+    24: {
+        id: 24,
+        title: 'One of One Celebrates Christmas & New Year at Zayed\'s Town Hall',
+        date: 'December 18, 2025',
+        source: 'One of One',
+        sourceUrl: '#',
+        image: 'images/news/DSC_2895.JPG',
+        content: `
+            <p>At One of One, we believe culture is built beyond the work.</p>
+            
+            <p>We welcomed the New Year in our Town Hall, creating a moment that reflects who we are: a company rooted in connection, creativity, and the joy of coming together, just as much as we value excellence.</p>
+            
+            <p>Because great spaces aren't only designed to be seen, but to be lived in, shared, and celebrated.</p>
+            
+            <p>Proud to have Identity Magazine covering the event and the spirit behind One of One.</p>
+            
+            <p>You can watch the full event coverage <a href="https://www.instagram.com/reel/DSseL97jUGA/?igsh=MXhsN2d4bHIxZjZ2ag==" target="_blank" style="color: #B39C75; text-decoration: underline;">here</a>.</p>
+        `
     }
 };
 
