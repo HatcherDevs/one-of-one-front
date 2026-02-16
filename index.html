@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html class="no-js" lang="en">
 
 <head>
@@ -18,12 +18,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- style sheets and font icons  -->
-    <link rel="stylesheet" href="css/vendors.min.css?v=20250124" />
-    <link rel="stylesheet" href="css/icon.min.css?v=20250124" />
-    <link rel="stylesheet" href="css/style.css?v=20250124" />
-    <link rel="stylesheet" href="css/responsive.css?v=20250124" />
-    <link rel="stylesheet" href="css/barber.css?v=20250124" />
-    <link rel="stylesheet" href="css/homepage.css?v=20250124" />
+    <link rel="stylesheet" href="css/vendors.min.css?v=20250125" />
+    <link rel="stylesheet" href="css/icon.min.css?v=20250125" />
+    <link rel="stylesheet" href="css/style.css?v=20250125" />
+    <link rel="stylesheet" href="css/responsive.css?v=20250125" />
+    <link rel="stylesheet" href="css/barber.css?v=20250125" />
+    <link rel="stylesheet" href="css/homepage.css?v=20250125" />
 
 
 </head>
@@ -576,27 +576,27 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
     <!-- javascript libraries -->
-    <script type="text/javascript" src="js/jquery.js?v=20250124"></script>
-    <script type="text/javascript" src="js/vendors.min.js?v=20250124"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20250124"></script>
+    <script type="text/javascript" src="js/jquery.js?v=20250125"></script>
+    <script type="text/javascript" src="js/vendors.min.js?v=20250125"></script>
+    <script type="text/javascript" src="js/articles-data.js?v=20250125"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
-    <script type="text/javascript" src="js/main.js?v=20250124"></script>
+    <script type="text/javascript" src="js/main.js?v=20250125"></script>
     
     <script type="text/javascript">
         // Load latest 3 English news articles on homepage
         $(document).ready(function() {
             if (typeof articlesData !== 'undefined') {
-                // Get English articles only (IDs: 24, 23, 22, 21, 14, 5, 7)
-                const englishArticleIds = ['24', '23', '22', '21', '14', '5', '7'];
+                // Get English articles only (25 first for homepage, then 24, 23, 22, 21, 14, 5, 7)
+                const englishArticleIds = ['25', '24', '23', '22', '21', '14', '5', '7'];
                 
                 // Show only first 3 English articles (or all if less than 3)
                 const displayIds = englishArticleIds.slice(0, 3);
                 
                 displayIds.forEach((id, index) => {
                     const article = articlesData[id];
-                    // Add cache busting for articles 21, 22, 23, and 24
-                    const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24') ? `${article.image}?v=${Date.now()}` : article.image;
+                    // Add cache busting for articles 21, 22, 23, 24, and 25
+                    const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25') ? `${article.image}?v=${Date.now()}` : article.image;
                     const articleHtml = `
                         <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
                             <div class="card border-0 bg-transparent">

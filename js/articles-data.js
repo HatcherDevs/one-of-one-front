@@ -480,6 +480,27 @@ const articlesData = {
             
             <p>You can watch the full event coverage <a href="https://www.instagram.com/reel/DSseL97jUGA/?igsh=MXhsN2d4bHIxZjZ2ag==" target="_blank" style="color: #B39C75; text-decoration: underline;">here</a>.</p>
         `
+    },
+    25: {
+        id: 25,
+        title: 'One of One Collaborates with iRead to enhance human awareness and build a cultured society',
+        date: 'February 8, 2026',
+        source: 'ZAWYA',
+        sourceUrl: 'https://www.zawya.com/en/press-release/companies-news/one-of-one-collaborates-with-iread-to-enhance-human-awareness-and-build-a-cultured-society-d8mqk633',
+        image: 'images/news/One-of-One-Collaborates-with-iRead.jpg',
+        content: `
+            <p>In a move that underscores its leadership as a company not solely focused on urban development but also on human development, One of One has announced a long-term cultural and knowledge-based partnership with iRead, the leading platform for promoting reading culture in the Arab region. This initiative aligns with the company's vision of creating conscious communities and connecting architectural innovation with cultural depth as an integral part of its social responsibility.</p>
+            
+            <p>This partnership is built on a strong conviction that reading and knowledge represent a way of life and a continuous daily practice, rather than a seasonal activity. Through this collaboration, One of One is aiming to create spaces for meaningful dialogue and thoughtful thinking against the challenges of the digital age, characterized by the rapid influx of short-form content and continuous distraction.</p>
+            
+            <p>The partnership kicks off with a discussion session titled "How to Regain Our Ability to Read, Focus, and Think Deeply in the Age of Digital Distraction," featuring novelist Ahmed Mourad. The session addressed the impact of excessive smartphone usage on people's ability to focus and think deeply, in an open dialogue aimed at exploring the role of reading as a tool for regaining awareness and attention control.</p>
+            
+            <p>To enhance the human and community dimension of this partnership, One of One announced the provision of iRead subscriptions for Al Nas Hospital, in an initiative aimed at making knowledge accessible to patients and medical staff, believing that spiritual and intellectual nourishment is an integral part of quality of life and recovery.</p>
+            
+            <p>Mr. Mostafa Salah, CEO and Board Member of One of One, stated: "At One of One, we always place humans at the heart of our growth strategy. Just as we prioritize precision of design in our projects, we attach equal importance to the quality of the cultural content we offer to our community. Our partnership with iRead is not merely a cultural collaboration; it is a strategic investment in awareness, aimed at creating a sustainable impact that extends to future generations."</p>
+            
+            <p>The signing ceremony was held at the company's Town Hall at Bridges project in Sheikh Zayed, with the presence of Mr. Mostafa Salah, Mr. Ahmed Mourad—novelist and screenwriter, Co-founder and Chairman of iRead—along with Eng. Engy El-Sabban, Co-founder and Board Member of iRead, and Mrs. Reham El-Sayegh, CEO of Resource Development at Al Nas Hospital.</p>
+        `
     }
 };
 
