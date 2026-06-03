@@ -501,6 +501,37 @@ const articlesData = {
             
             <p>The signing ceremony was held at the company's Town Hall at Bridges project in Sheikh Zayed, with the presence of Mr. Mostafa Salah, Mr. Ahmed Mourad—novelist and screenwriter, Co-founder and Chairman of iRead—along with Eng. Engy El-Sabban, Co-founder and Board Member of iRead, and Mrs. Reham El-Sayegh, CEO of Resource Development at Al Nas Hospital.</p>
         `
+    },
+    26: {
+        id: 26,
+        title: '"One of One" Announces Details of "Grounds" Project During the Opening of the Company\'s Headquarters',
+        date: 'May 20, 2026',
+        source: 'Invest-Gate',
+        sourceUrl: 'https://invest-gate.me/news/one-of-one-announces-details-of-grounds-project-during-the-opening-of-the-companys-headquarters/',
+        image: 'https://invest-gate.me/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-20-at-3.02.57-PM-750x470.jpeg',
+        content: `
+            <p>In a new step reflecting the continued implementation of its expansion strategy in the Egyptian market, One of One Developments announced the opening of its headquarters, aligning with the company's plan to support its growing operations, enhance its administrative structure during the coming phase, and strengthen its future projects across New Cairo, Sheikh Zayed, and their coastal projects, Invest-Gate reports.</p>
+            
+            <h3>Expansion Strategy in the Egyptian Market</h3>
+            <p>This move comes as part of the company's broader vision to further reinforce its presence in the Egyptian real estate market. One of One continues to adopt an expansion strategy focused on launching diversified projects that cater to different customer segments, while delivering real added value through innovative designs, high-quality execution, and integrated services.</p>
+            
+            <h3>Latest Updates on "Grounds" Project</h3>
+            <p>During the event, the company also revealed the latest updates on its new residential project, "Grounds," located in New Cairo, in the presence of Mr. Mostafa Salah, CEO and Board Member of One of One Developments, and Mr. Mahmoud Tammam, Vice Chairman of the company.</p>
+            
+            <p>"Grounds" is considered one of the company's flagship residential developments, offering a variety of unit types ranging from two bedroom to four bedroom apartments, catering to the needs of diverse customer segments. The project is built around a modern urban vision centered on open spaces, which account for more than 80% of the total land area, including an 11 feddan central park designed to enhance residents' quality of life and provide the highest standards of comfort and well-being.</p>
+            
+            <h3>Statement by Mostafa Salah</h3>
+            <p>Mostafa Salah, CEO and Board Member of One of One Developments, stated: "The opening of our headquarters marks an important milestone in the company's growth journey, reflecting our transition into a more advanced phase in terms of management and expansion. During the coming period, we aim to further strengthen the company's presence in the Egyptian real estate market through projects driven by quality and long-term planning.</p>
+            
+            <h3>Success of Bridges Project and Growth Plans</h3>
+            <p>He also added: "Grounds project builds on the success of our Bridges Project, through which the company achieved sales exceeding EGP 1.5 billion within approximately two and a half months. This reflects our vision of developing fully integrated urban communities, as well as the strong trust our clients place in the company. The coming period will witness an acceleration in construction progress and new launches, in line with our targeted growth plans and increased investments in the Egyptian market."</p>
+            
+            <h3>Collaboration with EDSA</h3>
+            <p>As part of its commitment to delivering an integrated real estate product that combines exceptional design quality and service efficiency, One of One appointed the internationally renowned planning firm EDSA to develop the masterplan for the new project. This step aligns with the company's strategy of developing projects based on modern planning standards that keep pace with the evolving real estate market.</p>
+            
+            <h3>Commitment to Sustainable Growth</h3>
+            <p>Through its latest developments, One of One continues to reinforce its position and commitment to delivering real estate products that align with market aspirations and customer needs, supporting the company's sustainable growth strategy and strengthening its competitiveness within Egypt's real estate sector. At the same time, these projects reaffirm the company's focus on developing integrated communities centered around people and enhancing the quality of life and well being of residents.</p>
+        `
     }
 };
 

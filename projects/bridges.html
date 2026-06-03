@@ -259,6 +259,178 @@
     <!-- End Project Section -->
 
 
+    <!-- Start Videos Section -->
+    <style>
+        .text-brown {
+            color: #715f45;
+        }
+
+        .lang-switch a {
+            color: #554A41 !important;
+            font-weight: 700;
+        }
+
+        .lang-switch a:hover,
+        .lang-switch a:focus {
+            color: #554A41 !important;
+        }
+
+        .bridges-dual-images {
+            padding-top: 16px;
+            padding-bottom: 8px;
+        }
+
+        .bridges-slider-container {
+            padding-right: 0 !important;
+        }
+
+        .mySwiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .mySwiper .swiper-slide {
+            text-align: center;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: auto;
+            height: clamp(380px, 52vw, 720px);
+        }
+
+        .mySwiper .swiper-slide img {
+            display: block;
+            width: auto;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        @media (max-width: 575.98px) {
+            .mySwiper .swiper-slide {
+                height: 300px;
+            }
+        }
+
+
+        .videos-custom {
+            padding-top: 10px;
+            padding-bottom: 26px;
+        }
+
+
+        .videos-custom-row {
+            --bs-gutter-x: 12px;
+            --bs-gutter-y: 12px;
+        }
+
+        .videos-custom-row>[class*="col-"] {
+            display: flex;
+        }
+
+        .video-thumb {
+            position: relative;
+            display: block;
+            overflow: hidden;
+            width: 100%;
+            aspect-ratio: 16 / 8;
+        }
+
+        .video-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .video-thumb .video-play-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.85);
+            color: #6b625a;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            line-height: 1;
+        }
+
+        .video-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.82);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            padding: 20px;
+        }
+
+        .video-modal.active {
+            display: flex;
+        }
+
+        .video-modal-content {
+            width: min(960px, 100%);
+            background: #000;
+            position: relative;
+        }
+
+        .video-modal-close {
+            position: absolute;
+            right: 10px;
+            top: 8px;
+            border: 0;
+            background: transparent;
+            color: #fff;
+            font-size: 30px;
+            line-height: 1;
+            z-index: 2;
+        }
+
+        .video-modal-player {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: block;
+            border: 0;
+            background: #000;
+        }
+    </style>
+    <section class="videos-custom" style="background-color: #eae4de;">
+        <div class="container-fluid px-lg-5">
+            <h2 class="fw-lighter" style="font-size: 3rem;color: #554A41;">
+                Videos<br>
+            </h2>
+            <div class="row videos-custom-row">
+                <div class="col-12 col-md-6">
+                    <a href="https://www.youtube.com/watch?v=v4QgOHmtmBQ" class="video-thumb"
+                        data-video-url="https://www.youtube.com/watch?v=v4QgOHmtmBQ" data-video-type="video">
+                        <img src="../images/projects/v-1.png" alt="Video Thumbnail 1">
+                        <span class="video-play-icon"><i class="bi bi-play-fill"></i></span>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6">
+                    <a href="https://www.youtube.com/watch?v=r3skL9DleQA" class="video-thumb"
+                        data-video-url="https://www.youtube.com/watch?v=r3skL9DleQA" data-video-type="video">
+                        <img src="../images/projects/v-2.png" alt="Video Thumbnail 2">
+                        <span class="video-play-icon"><i class="bi bi-play-fill"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Videos Section -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <button class="video-modal-close" id="videoModalClose" aria-label="Close video">&times;</button>
+            <div id="videoModalContainer"></div>
+        </div>
+    </div>
+
 
 
 
@@ -370,6 +542,93 @@
             }
         });
     </script>
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const modal = document.getElementById('videoModal');
+                const modalClose = document.getElementById('videoModalClose');
+                const modalContainer = document.getElementById('videoModalContainer');
+                const videoThumbs = document.querySelectorAll('.video-thumb');
+    
+                function closeVideoModal() {
+                    modal.classList.remove('active');
+                    modalContainer.innerHTML = '';
+                }
+    
+                function buildVideoPlayer(url, typeHint) {
+                    const lowerUrl = (url || '').toLowerCase();
+                    const useIframe = lowerUrl.includes('youtube.com') || lowerUrl.includes('youtu.be') ||
+                        lowerUrl.includes('vimeo.com') || typeHint === 'iframe';
+    
+                    if (useIframe) {
+                        const iframe = document.createElement('iframe');
+                        iframe.className = 'video-modal-player';
+                        iframe.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+                        iframe.allowFullscreen = true;
+                        iframe.src = lowerUrl.includes('youtube.com') || lowerUrl.includes('youtu.be')
+                            ? convertYoutubeToEmbed(url)
+                            : url;
+                        return iframe;
+                    }
+    
+                    const video = document.createElement('video');
+                    video.className = 'video-modal-player';
+                    video.controls = true;
+                    video.autoplay = true;
+                    video.playsInline = true;
+                    video.src = url;
+                    return video;
+                }
+    
+                function convertYoutubeToEmbed(url) {
+                    try {
+                        const parsedUrl = new URL(url);
+                        if (parsedUrl.hostname.includes('youtu.be')) {
+                            return `https://www.youtube.com/embed/${parsedUrl.pathname.replace('/', '')}?autoplay=1`;
+                        }
+                        if (parsedUrl.hostname.includes('youtube.com')) {
+                            const id = parsedUrl.searchParams.get('v');
+                            if (id) {
+                                return `https://www.youtube.com/embed/${id}?autoplay=1`;
+                            }
+                        }
+                    } catch (error) {
+                        return url;
+                    }
+                    return url;
+                }
+    
+                videoThumbs.forEach(function (thumb) {
+                    thumb.addEventListener('click', function (e) {
+                        e.preventDefault();
+    
+                        const url = thumb.getAttribute('data-video-url') || thumb.getAttribute('href');
+                        const typeHint = thumb.getAttribute('data-video-type');
+    
+                        if (!url || url === '#') {
+                            return;
+                        }
+    
+                        modalContainer.innerHTML = '';
+                        modalContainer.appendChild(buildVideoPlayer(url, typeHint));
+                        modal.classList.add('active');
+                    });
+                });
+    
+                modalClose.addEventListener('click', closeVideoModal);
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        closeVideoModal();
+                    }
+                });
+    
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape' && modal.classList.contains('active')) {
+                        closeVideoModal();
+                    }
+                });
+            });
+        </script>
+
  <script>
         // Submenu functionality
         document.addEventListener('DOMContentLoaded', function() {
