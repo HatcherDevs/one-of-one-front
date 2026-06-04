@@ -18,11 +18,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- style sheets and font icons  -->
-    <link rel="stylesheet" href="css/vendors.min.css?v=20250126" />
-    <link rel="stylesheet" href="css/icon.min.css?v=20250126" />
-    <link rel="stylesheet" href="css/style.css?v=20250126" />
-    <link rel="stylesheet" href="css/responsive.css?v=20250126" />
-    <link rel="stylesheet" href="css/barber.css?v=20250126" />
+    <link rel="stylesheet" href="css/vendors.min.css?v=20250127" />
+    <link rel="stylesheet" href="css/icon.min.css?v=20250127" />
+    <link rel="stylesheet" href="css/style.css?v=20250127" />
+    <link rel="stylesheet" href="css/responsive.css?v=20250127" />
+    <link rel="stylesheet" href="css/barber.css?v=20250127" />
 </head>
 
 <body data-mobile-nav-style="classic">
@@ -305,12 +305,12 @@
     <!-- End Footer Section -->
 
     <!-- javascript libraries -->
-    <script type="text/javascript" src="js/jquery.js?v=20250126"></script>
-    <script type="text/javascript" src="js/vendors.min.js?v=20250126"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20250126"></script>
+    <script type="text/javascript" src="js/jquery.js?v=20250127"></script>
+    <script type="text/javascript" src="js/vendors.min.js?v=20250127"></script>
+    <script type="text/javascript" src="js/articles-data.js?v=20250127"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
-    <script type="text/javascript" src="js/main.js?v=20250126"></script>
+    <script type="text/javascript" src="js/main.js?v=20250127"></script>
     
     <script>
         // Submenu functionality
@@ -340,7 +340,7 @@
                     const featuredId = englishArticleIds[0];
                     const featuredArticle = articlesData[featuredId];
                     if (featuredArticle) {
-                        const featuredImageSrc = (featuredId === '21' || featuredId === '22' || featuredId === '23' || featuredId === '24' || featuredId === '25' || featuredId === '26') ? `${featuredArticle.image}?v=20250126` : featuredArticle.image;
+                        const featuredImageSrc = (featuredId === '21' || featuredId === '22' || featuredId === '23' || featuredId === '24' || featuredId === '25' || featuredId === '26') ? `${featuredArticle.image}?v=20250127` : featuredArticle.image;
                         const featuredHtml = `
                             <a href="article-details.html?id=${featuredId}" class="position-relative d-block text-decoration-none">
                                 <img src="${featuredImageSrc}" alt="${featuredArticle.title}" style="width: 100%;margin-bottom: 0px;height: 500px;object-fit: cover;object-position: center;" data-no-retina="" onerror="this.src='images/news/Mask Group 20.png'">
@@ -362,7 +362,7 @@
                 englishArticleIds.forEach((id, index) => {
                     const article = articlesData[id];
                     if (article) {
-                        const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25' || id === '26') ? `${article.image}?v=20250126` : article.image;
+                        const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25' || id === '26') ? `${article.image}?v=20250127` : article.image;
                         const articleHtml = `
                             <div href="#" class="col-lg-4 col-md-6">
                                 <a href="article-details.html?id=${id}" class="card border-0 bg-transparent ">
