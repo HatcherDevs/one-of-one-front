@@ -596,7 +596,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 displayIds.forEach((id, index) => {
                     const article = articlesData[id];
                     // Add cache busting for articles 21, 22, 23, 24, and 25
-                    const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25') ? `${article.image}?v=${Date.now()}` : article.image;
+                    const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25' || id === '26') ? `${article.image}?v=${Date.now()}` : article.image;
                     const articleHtml = `
                         <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
                             <div class="card border-0 bg-transparent">
