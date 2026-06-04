@@ -508,7 +508,7 @@ const articlesData = {
         date: 'May 20, 2026',
         source: 'Invest-Gate',
         sourceUrl: 'https://invest-gate.me/news/one-of-one-announces-details-of-grounds-project-during-the-opening-of-the-companys-headquarters/',
-        image: 'images/news/Moustafa-wider-image.png',
+        image: 'images/news/Moustafa-wider-image-1.png',
         content: `
             <p>In a new step reflecting the continued implementation of its expansion strategy in the Egyptian market, One of One Developments announced the opening of its headquarters, aligning with the company's plan to support its growing operations, enhance its administrative structure during the coming phase, and strengthen its future projects across New Cairo, Sheikh Zayed, and their coastal projects, Invest-Gate reports.</p>
             
