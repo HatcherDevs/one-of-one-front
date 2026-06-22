@@ -277,7 +277,7 @@
 
                 // Load related articles (random 3 Arabic articles only, excluding current)
                 // Arabic article IDs: 1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19
-                const arabicArticleIds = ['1', '2', '3', '4', '6', '8', '9', '10', '11', '12', '13', '15', '16', '17', '18', '19'];
+                const arabicArticleIds = ['27', '1', '2', '3', '4', '6', '8', '9', '10', '11', '12', '13', '15', '16', '17', '18', '19'];
                 const allArticleIds = arabicArticleIds.filter(id => id != articleId);
                 const shuffled = allArticleIds.sort(() => 0.5 - Math.random());
                 const relatedIds = shuffled.slice(0, 3);
