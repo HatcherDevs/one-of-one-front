@@ -260,7 +260,7 @@
                 $('#article-date').text(article.date);
                 $('#article-source').text(article.source);
                 // Add cache busting for articles 21, 22, 23, and 24
-                const imageSrc = (articleId === '21' || articleId === '22' || articleId === '23' || articleId === '24' || articleId === '25' || articleId === '26') ? `${article.image}?v=${Date.now()}` : article.image;
+                const imageSrc = (articleId === '21' || articleId === '22' || articleId === '23' || articleId === '24' || articleId === '25' || articleId === '26' || articleId === '28' || articleId === '29') ? `${article.image}?v=${Date.now()}` : article.image;
                 $('#article-image').attr('src', imageSrc);
                 $('#article-image').attr('alt', article.title);
                 $('#article-content').html(article.content);
@@ -268,7 +268,7 @@
 
                 // Load related articles (random 3 English articles only, excluding current)
                 // English article IDs: 5, 7, 14, 21, 22, 23, 24
-                const englishArticleIds = ['26', '25', '24', '23', '22', '21', '14', '5', '7'];
+                const englishArticleIds = ['29', '28', '26', '25', '24', '23', '22', '21', '14', '5', '7'];
                 const allArticleIds = englishArticleIds.filter(id => id != articleId);
                 const shuffled = allArticleIds.sort(() => 0.5 - Math.random());
                 const relatedIds = shuffled.slice(0, 3);

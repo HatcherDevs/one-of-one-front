@@ -333,14 +333,14 @@
         $(document).ready(function() {
             if (typeof articlesData !== 'undefined') {
                 // Get all English articles (25 featured first, then 24, 23, 22, 21, 14, 5, 7)
-                const englishArticleIds = ['26', '25', '24', '23', '22', '21', '14', '5', '7'];
+                const englishArticleIds = ['29', '28', '26', '25', '24', '23', '22', '21', '14', '5', '7'];
                 
                 // Load featured article (first article)
                 if (englishArticleIds.length > 0) {
                     const featuredId = englishArticleIds[0];
                     const featuredArticle = articlesData[featuredId];
                     if (featuredArticle) {
-                        const featuredImageSrc = (featuredId === '21' || featuredId === '22' || featuredId === '23' || featuredId === '24' || featuredId === '25' || featuredId === '26') ? `${featuredArticle.image}?v=20250127` : featuredArticle.image;
+                        const featuredImageSrc = (featuredId === '21' || featuredId === '22' || featuredId === '23' || featuredId === '24' || featuredId === '25' || featuredId === '26' || featuredId === '28' || featuredId === '29') ? `${featuredArticle.image}?v=20250127` : featuredArticle.image;
                         const featuredHtml = `
                             <a href="article-details.html?id=${featuredId}" class="position-relative d-block text-decoration-none">
                                 <img src="${featuredImageSrc}" alt="${featuredArticle.title}" style="width: 100%;margin-bottom: 0px;height: 500px;object-fit: cover;object-position: center;" data-no-retina="" onerror="this.src='images/news/Mask Group 20.png'">
@@ -362,7 +362,7 @@
                 englishArticleIds.forEach((id, index) => {
                     const article = articlesData[id];
                     if (article) {
-                        const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25' || id === '26') ? `${article.image}?v=20250127` : article.image;
+                        const imageSrc = (id === '21' || id === '22' || id === '23' || id === '24' || id === '25' || id === '26' || id === '28' || id === '29') ? `${article.image}?v=20250127` : article.image;
                         const articleHtml = `
                             <div href="#" class="col-lg-4 col-md-6">
                                 <a href="article-details.html?id=${id}" class="card border-0 bg-transparent ">

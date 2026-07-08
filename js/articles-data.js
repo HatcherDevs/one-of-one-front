@@ -563,6 +563,63 @@ const articlesData = {
             
             <p>تأتي هذه الخطوة لتعكس فلسفة وان أوف وان في إعادة تعريف دور المطور العقاري كصانع وجهات حضارية وإنسانية مستدامة توازن بين روعة المعمار وثراء الفكر ومسؤولية الأثر، حيث يمثل التعاون مع الميثاق العالمي للأمم المتحدة خطوة عملية نحو دمج معايير الاستدامة العالمية في نسيج التطوير العمراني، بما يضمن صياغة مجتمعات مسؤولة تخدم أهداف التنمية الشاملة وتترك أثرًا إيجابيًا ممتدًا للأجيال القادمة.</p>
         `
+    },
+    28: {
+        id: 28,
+        title: 'One of One Joins the United Nations Global Compact Network Egypt',
+        date: 'June 9, 2026',
+        source: 'Invest-Gate',
+        sourceUrl: 'https://invest-gate.me/news/one-of-one-joins-the-united-nations-global-compact-network-egypt/',
+        image: 'images/news/UN-Global-Compact.jpg',
+        content: `
+            <p>In a strategic step that reflects its unique vision of building communities based on principles of responsibility, One of One Developments announced its official membership in the United Nations Global Compact Network Egypt (UNGCNE). This partnership comes to strengthen the shared commitment to advancing sustainable business practices and integrating the Ten Principles of the UN Global Compact and the Sustainable Development Goals (SDGs) into the core of Egypt's real estate sector, Invest-Gate reports.</p>
+            
+            <h3>Partnership Framework and Cooperation</h3>
+            <p>This partnership is based on an integrated working approach that allows One of One to work closely with the United Nations Global Compact Network Egypt across various events and strategic initiatives, in addition to exchanging expertise through advanced training programs and benefiting from knowledge resources, specialized libraries, and leading United Nations business acceleration programs. One of One chose this partnership due to the complete alignment between its values and corporate principles and the pillars of the Global Compact, especially in creating a fair work environment and developing a business culture based on transparency and environmental and social sustainability.</p>
+            
+            <h3>Women Empowerment and Leadership</h3>
+            <p>As part of its strong commitment to supporting Sustainable Development Goal 5 and the Women's Empowerment Principles, One of One stands out as a practical role model within Egypt's private sector. Women hold more than 50% of leadership and senior management positions within the company, which aligns with the United Nations Global Compact Network Egypt's efforts to close the gender leadership gap and build more inclusive, flexible, and internationally competitive workplaces.</p>
+            
+            <h3>Statement from One of One's CEO</h3>
+            <p>In this context, Mr. Mostafa Salah, CEO and Board Member of One of One, stated: "At One of One, our philosophy is built around three core pillars: (Person, Principle, Place), where we always place people at the center of strategic and development decisions. Our partnership today with the United Nations Global Compact as a member is not just a step toward institutional sustainability, but a true reflection of our commitment to creating a responsible business environment that inspires and endures over time."</p>
+            
+            <p>He added: "We believe that the real growth of any real estate developer is measured by its contribution to the quality of life within its community and its ability to build a fair and sustainable work environment that supports equal opportunities and empowers female leaders, whose presence at the forefront of our organization proudly exceeds half of our leadership positions."</p>
+            
+            <h3>Statement from the United Nations Global Compact Network Egypt</h3>
+            <p>For her part, Ms. Walaa El Husseiny, CEO of the United Nations Global Compact Network Egypt, commented on this strategic cooperation, saying: "The membership of One of One in the United Nations Global Compact Network Egypt represents a strong addition to our ongoing efforts to transform sustainability and responsible business practices from a voluntary commitment into established institutional practices that lead the private sector toward becoming a regional leader in sustainable business."</p>
+            
+            <p>She added: "Through this partnership, we will work together through knowledge resources and business accelerators that contribute to enhancing the real estate sector's ability to adopt integrated sustainability solutions that improve the ranking of Egyptian companies with international rating agencies and create sustainable local and global impact that serves comprehensive development goals."</p>
+            
+            <h3>One of One's Vision for Sustainable Development</h3>
+            <p>This step reflects One of One's philosophy of redefining the role of the real estate developer as a creator of sustainable urban and human destinations that balance architectural excellence, richness of thought, and responsibility of impact. The cooperation with the United Nations Global Compact represents a practical step toward integrating global sustainability standards into the fabric of urban development, ensuring the creation of responsible communities that serve comprehensive development goals and leave a lasting positive impact for future generations.</p>
+        `
+    },
+    29: {
+        id: 29,
+        title: 'One of One Collaborates with Dex Squared Hospitality to Bring a Global Hotel Brand for Bridges',
+        date: 'June 25, 2026',
+        source: 'Property Plus',
+        sourceUrl: 'https://propertypluseg.com/one-of-one-collaborates-with-dex-squared-hospitality-to-bring-a-global-hotel-brand-for-bridges/',
+        image: 'images/news/Dex-Squared-Hospitality.png',
+        content: `
+            <p>One of One has announced the signing of a strategic collaboration with Dex Squared Hospitality, a leading hospitality consultancy firm, in a move that supports Egypt's development agenda and the objectives of Egypt Vision 2030 aimed at boosting the tourism sector and increasing hospitality and accommodation capacity across the country.</p>
+            
+            <p>Under the agreement, Dex Squared Hospitality will serve as the hospitality consultant for all current and future projects by One of One, ensuring the integration of international hospitality standards across the company's portfolio. The collaboration aims to transform One of One's projects into fully managed hospitality assets that deliver premium guest experiences and maximize long-term investment returns.</p>
+            
+            <p>The signing ceremony took place at Dex Squared Hospitality's headquarters in Dubai, in the presence of Mr. Mostafa Salah, CEO and Board Member of One of One, Mr. Halim Fouad, Chief Operating Officer of Dex Squared Hospitality, alongside senior executives from both organizations and a distinguished group of experts from the real estate and tourism sectors. The collaboration marks a significant step toward delivering exceptional lifestyle and investment experiences that redefine the concept of integrated mixed-use destinations.</p>
+            
+            <h3>A Global Hotel Brand for Bridges</h3>
+            <p>The first milestone of this strategic alliance will be the introduction of a globally recognized hotel brand within Bridges, One of One's flagship development project in West Cairo. Spanning a total area of 10 feddans and backed by investments of EGP 12 billion, the project will feature a fully integrated hospitality component designed to accommodate growing tourism demand and support both business and leisure travel. Strategically located directly on the 26th of July Corridor in Sheikh Zayed City, Bridges is poised to become a vibrant destination for business, hospitality, and lifestyle experiences.</p>
+            
+            <h3>Statement from One of One's Chief Development Officer</h3>
+            <p>Commenting on the collaboration, Eng. Hussein Shoukry, Chief Development Officer at One of One, said: "Our collaboration with Dex Squared Hospitality represents a key milestone in our expansion journey and reflects our commitment to forging alliances with global industry leaders to create lasting value across our developments. Partnering with a hospitality consultant of this caliber will significantly enhance the competitiveness of our developments and position Bridges as a dynamic destination that seamlessly combines business, services, and hospitality in line with the highest international standards."</p>
+            
+            <h3>Statement from Dex Squared Hospitality's COO</h3>
+            <p>For his part, Mr. Halim Fouad, Chief Operating Officer of Dex Squared Hospitality, stated: "Our collaboration with One of One reflects the confidence placed in our global expertise and highlights the tremendous opportunities within Egypt's real estate and hospitality sectors. Through this long-term collaboration, we look forward to creating a distinctive hospitality strategy that aligns with One of One's distinctive development philosophy while introducing international hospitality best practices across its projects. Together, we aim to create exceptional guest experiences and deliver sustainable value for investors."</p>
+            
+            <h3>Continued Growth Strategy</h3>
+            <p>Through this collaboration, One of One continues to advance its ambitious growth strategy through a portfolio of distinctive projects, including Bridges in Sheikh Zayed, envisioned as a premier hub for business and hospitality, and Grounds in New Cairo, strategically located with direct access to the Ring Road. These developments reflect the company's commitment to creating integrated destinations that support sustainable urban development and meet the evolving demands of the future.</p>
+        `
     }
 };
 
