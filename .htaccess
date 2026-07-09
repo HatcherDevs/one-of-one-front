@@ -1,0 +1,16 @@
+# Force UTF-8 encoding for all HTML files
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .htm .css .js .xml .json
+
+# Force UTF-8 charset in Content-Type header
+<IfModule mod_headers.c>
+    Header set Content-Type "text/html; charset=UTF-8"
+</IfModule>
+
+# Also set for specific file types
+<FilesMatch "\.(html|htm)$">
+    ForceType 'text/html; charset=UTF-8'
+    <IfModule mod_headers.c>
+        Header set Content-Type "text/html; charset=UTF-8"
+    </IfModule>
+</FilesMatch>
