@@ -129,7 +129,7 @@
                 <div class="col-lg-8">
                     <!-- Article Image -->
                     <div class="mb-2">
-                        <img id="article-image" src="" alt="صورة المقالة" class="w-100" style="max-height: 500px; object-fit: cover; object-position: top;">
+                        <img id="article-image" src="" alt="صورة المقالة" class="w-100" style="width: 100%; margin-bottom: 0px; height: 500px; object-fit: cover; object-position: center 20%;">
                     </div>
 
                     <!-- Article Meta -->
@@ -295,11 +295,7 @@
                 $('#article-source').text(arabicArticle.source);
                 $('#article-image').attr('src', arabicArticle.image);
                 $('#article-image').attr('alt', arabicArticle.title);
-                if (articleId === '30') {
-                    $('#article-image').css('object-position', '50% 20%');
-                } else {
-                    $('#article-image').css('object-position', '50% 0%');
-                }
+                $('#article-image').css('object-position', 'top');
                 $('#article-content').html(arabicArticle.content);
                 $('#article-source-link').attr('href', arabicArticle.sourceUrl);
 
