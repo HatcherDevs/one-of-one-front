@@ -522,7 +522,7 @@
     <!-- javascript libraries -->
     <script type="text/javascript" src="js/jquery.js"></script>
     <script type="text/javascript" src="js/vendors.min.js"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20261216"></script>
+    <script type="text/javascript" src="js/articles-data.js?v=20261216b"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js"></script>
@@ -551,24 +551,25 @@
                 }
                 
                 // Get Arabic articles only (newest first)
-                const arabicArticleIds = ['31', '27', '1', '2', '3', '4', '6', '8', '9', '10'];
+                const arabicArticleIds = ['30', '27', '1', '2', '3', '4', '6', '8', '9', '10'];
                 
                 // Show only first 3 articles
                 const displayIds = arabicArticleIds.slice(0, 3);
                 
                 displayIds.forEach((id, index) => {
                     const article = articlesData[id];
+                    const arabicArticle = article.arabic || article;
                     const articleHtml = `
                         <div class="col-lg-4 col-md-6 col-12 px-4 mb-4">
                             <div class="card border-0 bg-transparent">
-                                <img src="${article.image}" class="card-img-top rounded" alt="${article.title}" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/home/news/news-${index + 1}.png'">
+                                <img src="${arabicArticle.image}" class="card-img-top rounded" alt="${arabicArticle.title}" style="height: 280px; object-fit: cover; object-position: top;" onerror="this.src='images/home/news/news-${index + 1}.png'">
                                 <div class="card-body px-0">
                                     <p class="mb-1 small text-muted">
-                                        <i class="bi bi-calendar3 me-2"></i> ${convertDateToArabic(article.date)}
+                                        <i class="bi bi-calendar3 me-2"></i> ${convertDateToArabic(arabicArticle.date)}
                                     </p>
-                                    <h5 class="card-title text-dark-gray fw-normal sm-fs-22">${article.title}</h5>
+                                    <h5 class="card-title text-dark-gray fw-normal sm-fs-22">${arabicArticle.title}</h5>
                                     <p class="card-text text-muted small lh-sm">
-                                        ${$(article.content).first().text().substring(0, 150)}...
+                                        ${$(arabicArticle.content).first().text().substring(0, 150)}...
                                         <a href="pages/article-details-ar.html?id=${id}" class="text-decoration-none fw-semibold" style="color: #B39C75;">اقرأ المزيد</a>
                                     </p>
                                 </div>
