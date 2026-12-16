@@ -14,3 +14,20 @@ AddCharset UTF-8 .html .htm .css .js .xml .json
         Header set Content-Type "text/html; charset=UTF-8"
     </IfModule>
 </FilesMatch>
+
+# --- Automatic cache revalidation (no manual version numbers) ---
+# Browsers must check with the server before reusing HTML/CSS/JS/images.
+# If the file changed on the server they download the new one automatically;
+# if it did not change the server replies 304 and the cached copy is used.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+        Header set Pragma "no-cache"
+    </FilesMatch>
+    <FilesMatch "\.(css|js|png|jpe?g|gif|svg|webp|ico|mp4|mov|pdf)$">
+        Header set Cache-Control "public, max-age=0, must-revalidate"
+    </FilesMatch>
+    <FilesMatch "\.(woff2?|ttf|eot)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>

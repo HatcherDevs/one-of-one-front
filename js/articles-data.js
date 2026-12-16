@@ -627,7 +627,7 @@ const articlesData = {
         date: 'December 10, 2026',
         source: 'Invest-Gate',
         sourceUrl: 'https://invest-gate.me/news/orange-egypt-and-one-of-one-sign-strategic-partnership-to-advance-digital-infrastructure-at-bridges-project/',
-        image: '/images/news/EZT05139%20Edit2.png',
+        image: '/images/news/EZT05139%20Edit2.png?v=20261216-1',
         content: `
             <p>One of One reinforces its vision of creating integrated business destinations through Bridges, a landmark development in West Cairo featuring 1,700 administrative, medical, and retail units.</p>
             <p>Orange Egypt will provide comprehensive Triple Play solutions, combining high-speed internet, IPTV television, and IP fixed-line phone service to enhance the project's operational efficiency.</p>
@@ -651,7 +651,7 @@ const articlesData = {
             date: 'December 9, 2026',
             source: 'الجريدة العقارية',
             sourceUrl: 'https://www.aleqaria.com.eg/post/details/361400/%D9%88%D8%A7%D9%86-%D8%A7%D9%88%D9%81-%D9%88%D8%A7%D9%86',
-            image: '/images/news/EZT05139%20Edit2.png',
+            image: '/images/news/EZT05139%20Edit2.png?v=20261216-1',
             content: `
                 <p>وان أوف وان ترسخ رؤيتها في ابتكار وجهات أعمال متكاملة من خلال مشروع Bridges الذي يضم 1,700 وحدة إدارية وطبية وتجارية غرب القاهرة.</p>
                 <p>اورنچ مصر توفر حلول Triple Play المتكاملة التي تشمل الإنترنت فائق السرعة والهاتف الثابت والتلفزيون الرقمي IPTV لدعم كفاءة العمليات التشغيلية بالمشروع.</p>
