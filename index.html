@@ -578,7 +578,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <!-- javascript libraries -->
     <script type="text/javascript" src="js/jquery.js?v=20260708"></script>
     <script type="text/javascript" src="js/vendors.min.js?v=20260708"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20260708"></script>
+    <script type="text/javascript" src="js/articles-data.js?v=20261216"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js?v=20260708"></script>
@@ -587,8 +587,8 @@ document.addEventListener('DOMContentLoaded', function() {
         // Load latest 3 English news articles on homepage
         $(document).ready(function() {
             if (typeof articlesData !== 'undefined') {
-                // Get English articles only (25 first for homepage, then 24, 23, 22, 21, 14, 5, 7)
-                const englishArticleIds = ['29', '28', '26', '25', '24', '23', '22', '21', '14', '5', '7'];
+                // Get English articles only (newest first)
+                const englishArticleIds = ['30', '29', '28', '26', '25', '24', '23', '22', '21', '14', '5', '7'];
                 
                 // Show only first 3 English articles (or all if less than 3)
                 const displayIds = englishArticleIds.slice(0, 3);

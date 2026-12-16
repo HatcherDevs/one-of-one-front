@@ -307,7 +307,7 @@
     <!-- javascript libraries -->
     <script type="text/javascript" src="js/jquery.js?v=20260708"></script>
     <script type="text/javascript" src="js/vendors.min.js?v=20260708"></script>
-    <script type="text/javascript" src="js/articles-data.js?v=20260708"></script>
+    <script type="text/javascript" src="js/articles-data.js?v=20261216"></script>
     <script async defer
         src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCA56KqSJ11nQUw_tXgXyNMiPmQeM7EaSA&callback=initMap"></script>
     <script type="text/javascript" src="js/main.js?v=20260708"></script>
@@ -332,8 +332,8 @@
         // Load all English articles on news-and-press page
         $(document).ready(function() {
             if (typeof articlesData !== 'undefined') {
-                // Get all English articles (25 featured first, then 24, 23, 22, 21, 14, 5, 7)
-                const englishArticleIds = ['29', '28', '26', '25', '24', '23', '22', '21', '14', '5', '7'];
+                // Get all English articles (newest first)
+                const englishArticleIds = ['30', '29', '28', '26', '25', '24', '23', '22', '21', '14', '5', '7'];
                 
                 // Load featured article (first article)
                 if (englishArticleIds.length > 0) {

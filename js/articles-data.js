@@ -620,6 +620,55 @@ const articlesData = {
             <h3>Continued Growth Strategy</h3>
             <p>Through this collaboration, One of One continues to advance its ambitious growth strategy through a portfolio of distinctive projects, including Bridges in Sheikh Zayed, envisioned as a premier hub for business and hospitality, and Grounds in New Cairo, strategically located with direct access to the Ring Road. These developments reflect the company's commitment to creating integrated destinations that support sustainable urban development and meet the evolving demands of the future.</p>
         `
+    },
+    30: {
+        id: 30,
+        title: 'Orange Egypt and One of One Sign Strategic Partnership to Advance Digital Infrastructure at Bridges Project',
+        date: 'December 10, 2026',
+        source: 'Invest-Gate',
+        sourceUrl: 'https://invest-gate.me/news/orange-egypt-and-one-of-one-sign-strategic-partnership-to-advance-digital-infrastructure-at-bridges-project/',
+        image: '/images/news/EZT05139%20Edit2.png',
+        content: `
+            <p>One of One reinforces its vision of creating integrated business destinations through Bridges, a landmark development in West Cairo featuring 1,700 administrative, medical, and retail units.</p>
+            <p>Orange Egypt will provide comprehensive Triple Play solutions, combining high-speed internet, IPTV television, and IP fixed-line phone service to enhance the project's operational efficiency.</p>
+            <p>In a move underscoring their shared commitment to advancing digital infrastructure and enhancing telecommunications services across commercial and administrative developments, Orange Egypt and One of One have announced a strategic partnership to develop the digital infrastructure at the Bridges project in Sheikh Zayed City, West Cairo, Invest-Gate reports.</p>
+            <p>Under the partnership, Orange Egypt will equip the development with its integrated Triple Play solutions, bringing together high-speed internet, fixed-line phone, and IPTV digital television. This unified suite of digital and telecom services will enable businesses and tenants at Bridges to benefit from seamless connectivity and flexible solutions tailored to the diverse operational and day-to-day requirements of their activities.</p>
+            <h3>A Model of Real Estate and Technology Integration</h3>
+            <p>The partnership represents a practical model of synergy between real estate development and technological innovation. It reflects One of One's commitment to embedding cutting-edge technologies into the core of Bridges, creating a connected and sustainable business environment. At the same time, it reinforces Orange Egypt's position as a trusted technology partner, leveraging its expertise to enhance connectivity and operational efficiency across major developments. The collaboration also aligns with Egypt's efforts to accelerate digital transformation and advance the objectives of Egypt Vision 2030 and the Digital Egypt Strategy.</p>
+            <h3>Bridges Spans 10 Acres and Features 1,700 Units</h3>
+            <p>Spanning 10 acres, Bridges comprises approximately 1,700 administrative, medical, and retail units, alongside a fully integrated hotel. The development has been designed to attract leading corporations, international brands, restaurants, and hospitality providers through a distinctive combination of contemporary architecture and a diverse mix of business and lifestyle offerings, all supported by smart infrastructure designed to meet the evolving needs of the business community.</p>
+            <h3>Statement from Orange Egypt</h3>
+            <p>Commenting on the partnership, Eng. Mohamed Shebl, Chief Business Officer at Orange Egypt, said: "Our partnership with One of One at Bridges marks an important step in expanding our presence across business developments and leveraging Orange's global expertise and technological capabilities to deliver integrated digital solutions that enhance operational efficiency and address the evolving needs of businesses."</p>
+            <p>He added: "We are committed to building long-term partnerships with real estate developers and delivering telecommunications services tailored to the unique nature of each development and designed to support the growth of its business community. Through this collaboration, we continue to contribute to creating connected work environments that offer greater flexibility and efficiency, supporting Egypt's ongoing digital transformation."</p>
+            <h3>Strengthening Bridges' Position as a Business Destination</h3>
+            <p>The partnership further strengthens Bridges' position as a business destination in West Cairo by equipping it with advanced digital infrastructure capable of meeting the needs of businesses and commercial activities while accommodating their future growth. Meanwhile, Orange Egypt continues to expand its partnerships with real estate developers, delivering integrated telecommunications solutions that streamline operations and enhance the overall user experience.</p>
+            <h3>Statement from One of One</h3>
+            <p>For his part, Mostafa Salah, CEO and Board Member of One of One, said: "We are pleased to partner with Orange Egypt, one of the leading telecommunications companies, with extensive expertise in delivering digital solutions and integrated communication services."</p>
+            <p>He added: "This partnership marks an important milestone in our commitment to developing Bridges as a connected, future-ready business destination. At One of One, the customer experience is at the heart of everything we do. We continuously strive to provide services and solutions that deliver tangible value to our customers' everyday experiences, making their time at Bridges more convenient and seamless. Our collaboration with Orange Egypt represents another important step toward fulfilling this commitment."</p>
+        `
+    },
+    31: {
+        id: 31,
+        title: 'شراكة استراتيجية بين اورنچ مصر ووان اوف وان للتطوير العمراني لتطوير البنية التحتية الرقمية بمشروع Bridges',
+        date: 'December 9, 2026',
+        source: 'الجريدة العقارية',
+        sourceUrl: 'https://www.aleqaria.com.eg/post/details/361400/%D9%88%D8%A7%D9%86-%D8%A7%D9%88%D9%81-%D9%88%D8%A7%D9%86',
+        image: '/images/news/EZT05139%20Edit2.png',
+        content: `
+            <p>وان أوف وان ترسخ رؤيتها في ابتكار وجهات أعمال متكاملة من خلال مشروع Bridges الذي يضم 1,700 وحدة إدارية وطبية وتجارية غرب القاهرة.</p>
+            <p>اورنچ مصر توفر حلول Triple Play المتكاملة التي تشمل الإنترنت فائق السرعة والهاتف الثابت والتلفزيون الرقمي IPTV لدعم كفاءة العمليات التشغيلية بالمشروع.</p>
+            <p>في خطوة تعكس التزامهما بتطوير البنية التحتية الرقمية وتعزيز خدمات الاتصالات بالمشروعات التجارية والإدارية، وبموجب هذه الشراكة، تتولى اورنچ مصر تزويد المشروع بحلول Triple Play المتكاملة، التي تجمع بين الإنترنت فائق السرعة، والهاتف الثابت، والتلفزيون الرقمي IPTV، بما يتيح للشركات ومستأجري مشروع Bridges الاستفادة من باقة موحدة من الخدمات الرقمية والاتصالية، مع مرونة تلائم طبيعة الأنشطة المختلفة ومتطلباتها التشغيلية واليومية.</p>
+            <p>أعلنت اورنچ مصر وشركة وان اوف وان للتطوير العمراني عن توقيع شراكة استراتيجية لتطوير البنية التحتية الرقمية بمشروع Bridges بمدينة الشيخ زايد غرب القاهرة، من خلال توفير منظومة متكاملة من خدمات الاتصالات والحلول التكنولوجية التي تعزز كفاءة التشغيل وترتقي بتجربة الشركات والمستأجرين داخل المشروع.</p>
+            <h3>نموذج للتكامل بين التطوير العمراني والابتكار التكنولوجي</h3>
+            <p>وتجسد هذه الشراكة نموذجاً عملياً للتكامل بين التطوير العمراني والابتكار التكنولوجي؛ حيث تعكس التزام وان أوف وان بدمج أحدث التقنيات في صميم منظومة مشروع Bridges لتقديم تجربة عمل متصلة ومستدامة، بالتوازي مع مواصلة اورنچ مصر ترسيخ دورها كشريك تكنولوجي موثوق يرفع كفاءة الاتصال بالمشروعات الكبرى، بما يتماشى مع توجهات الدولة لتسريع التحول الرقمي وتحقيق مستهدفات «رؤية مصر 2030» واستراتيجية مصر الرقمية.</p>
+            <h3>10 أفدنة و1,700 وحدة</h3>
+            <p>ويمتد مشروع Bridges على مساحة 10 أفدنة، ويضم نحو 1,700 وحدة إدارية وطبية وتجارية بالإضافة إلى فندق متكامل، وقد تم تصميمه ليستقطب كبرى الشركات والعلامات التجارية العالمية والمطاعم وخدمات الضيافة، من خلال المزج بين التصميم المعماري العصري وتنوع الأنشطة، مدعوماً ببنية تحتية ذكية تلبي تطلعات مجتمع الأعمال.</p>
+            <h3>تصريحات الرئيس التنفيذي لوان أوف وان</h3>
+            <p>وفي هذا السياق، صرّح مصطفى صلاح، الرئيس التنفيذي وعضو مجلس إدارة شركة وان أوف وان للتطوير العمراني: «يسعدنا التعاون مع اورنچ مصر، إحدى الشركات الرائدة في قطاع الاتصالات، والتي تتمتع بخبرات واسعة في تقديم الحلول الرقمية وخدمات الاتصالات المتكاملة». وأضاف: «تمثل هذه الشراكة خطوة مهمة في التزامنا بتطوير Bridges ليكون وجهة أعمال متصلة ومستعدة للمستقبل. ففي وان اوف وان، تأتي تجربة عملائنا في صميم كل ما نقوم به، ونعمل باستمرار على توفير الخدمات والحلول التي تضيف قيمة حقيقية إلى تجربتهم اليومية، وتجعل وجودهم في Bridges أكثر سهولة وراحة. ويتيح لنا التعاون مع اورنچ اتخاذ خطوة جديدة نحو تحقيق هذا الالتزام».</p>
+            <h3>تعليق اورنچ مصر</h3>
+            <p>ومن جانبه صرّح المهندس محمد شبل، نائب الرئيس التنفيذي لقطاع الأعمال في اورنچ مصر: «تمثل شراكتنا مع وان اوف وان في مشروع Bridges خطوة مهمة نحو توسيع نطاق خدماتنا في مشروعات الأعمال، وتوظيف خبرات اورنچ العالمية وقدراتها التكنولوجية لتقديم حلول رقمية متكاملة تدعم كفاءة التشغيل وتواكب احتياجات الشركات المتغيرة». وأضاف: «نحرص على بناء شراكات طويلة الأمد مع المطورين العقاريين، وتوفير خدمات اتصالات تتناسب مع طبيعة كل مشروع وتدعم نمو أعمال عملائه. ومن خلال هذا التعاون، نواصل المساهمة في تطوير بيئات عمل متصلة تتمتع بالمرونة والكفاءة، بما يدعم التحول الرقمي في مصر».</p>
+            <p>وتعزز هذه الشراكة مقومات مشروع Bridges كوجهة للأعمال في غرب القاهرة، من خلال توفير بنية تحتية رقمية تدعم احتياجات الشركات والأنشطة التجارية وتواكب نمو أعمالها، فيما تواصل اورنچ مصر توسيع شراكاتها مع المطورين العقاريين لتقديم حلول اتصالات متكاملة ترفع كفاءة التشغيل وتحسن تجربة المستخدمين.</p>
+        `
     }
 };
 
