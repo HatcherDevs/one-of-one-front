@@ -294,6 +294,9 @@
                 $('#article-source').text(article.source);
                 $('#article-image').attr('src', article.image);
                 $('#article-image').attr('alt', article.title);
+                if (articleId === '31') {
+                    $('#article-image').css('object-position', '50% 20%');
+                }
                 $('#article-content').html(article.content);
                 $('#article-source-link').attr('href', article.sourceUrl);
 
